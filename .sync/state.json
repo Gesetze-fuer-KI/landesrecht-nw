@@ -844,11 +844,11 @@
    "next_version_from": null
   },
   "nw-27263": {
-   "lastmod": "2024-08-08",
+   "lastmod": "2026-12-02",
    "next_version_from": null
   },
   "nw-27264": {
-   "lastmod": "2024-08-08",
+   "lastmod": "2026-12-02",
    "next_version_from": null
   },
   "nw-27281": {
@@ -1940,7 +1940,7 @@
    "next_version_from": null
   },
   "nw-29220": {
-   "lastmod": "2024-09-14",
+   "lastmod": "2026-12-02",
    "next_version_from": null
   },
   "nw-29223": {
@@ -2216,7 +2216,7 @@
    "next_version_from": null
   },
   "nw-29799": {
-   "lastmod": "2025-12-09",
+   "lastmod": "2026-12-02",
    "next_version_from": null
   },
   "nw-29825": {
@@ -2496,7 +2496,7 @@
    "next_version_from": null
   },
   "nw-30179": {
-   "lastmod": "2016-03-24",
+   "lastmod": "2026-12-02",
    "next_version_from": null
   },
   "nw-30180": {
@@ -2728,7 +2728,7 @@
    "next_version_from": null
   },
   "nw-30845": {
-   "lastmod": "2024-06-12",
+   "lastmod": "2026-12-02",
    "next_version_from": null
   },
   "nw-30847": {
@@ -3136,7 +3136,7 @@
    "next_version_from": null
   },
   "nw-31559": {
-   "lastmod": "2026-01-28",
+   "lastmod": "2026-12-02",
    "next_version_from": null
   },
   "nw-31564": {
@@ -3148,7 +3148,7 @@
    "next_version_from": null
   },
   "nw-31578": {
-   "lastmod": "2021-05-28",
+   "lastmod": "2026-12-02",
    "next_version_from": null
   },
   "nw-31582": {
@@ -3336,7 +3336,7 @@
    "next_version_from": null
   },
   "nw-31925": {
-   "lastmod": "2017-07-06",
+   "lastmod": "2026-12-02",
    "next_version_from": null
   },
   "nw-31988": {
@@ -3440,7 +3440,7 @@
    "next_version_from": null
   },
   "nw-32228": {
-   "lastmod": "2025-12-09",
+   "lastmod": "2026-12-02",
    "next_version_from": null
   },
   "nw-32245": {
@@ -3452,7 +3452,7 @@
    "next_version_from": null
   },
   "nw-32257": {
-   "lastmod": "2026-09-25",
+   "lastmod": "2026-12-02",
    "next_version_from": null
   },
   "nw-32258": {
@@ -3500,7 +3500,7 @@
    "next_version_from": null
   },
   "nw-32344": {
-   "lastmod": "2023-12-28",
+   "lastmod": "2026-12-02",
    "next_version_from": null
   },
   "nw-32345": {
@@ -3608,7 +3608,7 @@
    "next_version_from": null
   },
   "nw-32448": {
-   "lastmod": "2024-08-31",
+   "lastmod": "2026-12-02",
    "next_version_from": null
   },
   "nw-32451": {
@@ -4332,7 +4332,7 @@
    "next_version_from": null
   },
   "nw-34047": {
-   "lastmod": "2026-09-08",
+   "lastmod": "2026-12-02",
    "next_version_from": null
   },
   "nw-34048": {
@@ -4388,7 +4388,7 @@
    "next_version_from": null
   },
   "nw-34139": {
-   "lastmod": "2025-12-09",
+   "lastmod": "2026-12-02",
    "next_version_from": null
   },
   "nw-34140": {
@@ -4808,7 +4808,7 @@
    "next_version_from": null
   },
   "nw-34650": {
-   "lastmod": "2026-10-01",
+   "lastmod": "2026-12-02",
    "next_version_from": null
   },
   "nw-34659": {
@@ -4829,6 +4829,10 @@
   },
   "nw-34679": {
    "lastmod": "2026-11-25",
+   "next_version_from": null
+  },
+  "nw-34682": {
+   "lastmod": "2026-12-02",
    "next_version_from": null
   }
  },
@@ -5542,7 +5546,6 @@
   "https://recht.nrw.de/lrgv/rechtsverordnung/01102014-verordnung-ueber-die-gleichwertigkeit-von-bildungsnachweisen-mit-der": "31125",
   "https://recht.nrw.de/lrgv/rechtsverordnung/01102020-verordnung-ueber-die-technischen-und-organisatorischen": "32772",
   "https://recht.nrw.de/lrgv/rechtsverordnung/01102021-rechtsverordnung-fuer-schutzbestimmungen-im-bereich": "33239",
-  "https://recht.nrw.de/lrgv/rechtsverordnung/01102026-ausbildungs-und-pruefungsverordnung-umwelttechnischer-dienst-21-vap": "34650",
   "https://recht.nrw.de/lrgv/rechtsverordnung/01102026-hochschul-leistungsbezuegeverordnung-hleistbvo": "28831",
   "https://recht.nrw.de/lrgv/rechtsverordnung/01112002-verordnung-zur-anpassung-der-grenzen-der-amtsgerichtsbezirke": "28238",
   "https://recht.nrw.de/lrgv/rechtsverordnung/01112016-verordnung-zur-sicherung-der-aufgaben-im-hochschulbereich-und-zur": "28128",
@@ -5562,6 +5565,23 @@
   "https://recht.nrw.de/lrgv/rechtsverordnung/02072021-verordnung-zur-ausfuehrung-des-ss-97-abs-4-schulgesetz": "28949",
   "https://recht.nrw.de/lrgv/rechtsverordnung/02072025-verordnung-zur-datenmeldung-der-teilnahme": "29685",
   "https://recht.nrw.de/lrgv/rechtsverordnung/02102026-egrundakten-einfuehrungsverordnung-nrw-egruvo-nrw": "34315",
+  "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-ausbildungs-und-pruefungsverordnung-agrar-22-vap-22-agrd": "34139",
+  "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-ausbildungs-und-pruefungsverordnung-umwelt-22-vap-u-22": "32228",
+  "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-ausbildungs-und-pruefungsverordnung-umwelttechnischer-dienst-21-vap": "34650",
+  "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-ausbildungsordnung-verwaltungsdienst-12-apovd12": "31578",
+  "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-ausbildungsordnung-werkdienst-apowd": "30845",
+  "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-ausbildungsverordnung-vollzugs-und-verwaltungsdienst-21-avo-vvd-21": "34047",
+  "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-lwpg-belastungsausgleichsrechtsverordnung-lwpvo": "34682",
+  "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-rechtspflegerausbildungsordnung-rpflao": "32257",
+  "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-verordnung-ueber-ausbildung-und-pruefung-amtlicher": "29799",
+  "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-verordnung-ueber-die-ausbildung-und-pruefung-der-justizfachwirtinnen": "32448",
+  "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-verordnung-ueber-die-ausbildung-und-pruefung-fuer-den-archivdienst": "31925",
+  "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-verordnung-ueber-die-ausbildung-und-pruefung-fuer-die-aemtergruppe-1": "32344",
+  "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-verordnung-ueber-die-ausbildung-und-pruefung-fuer-die-laufbahn-der": "27264",
+  "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-verordnung-ueber-die-ausbildung-und-pruefung-fuer-die-laufbahn-der-0": "27263",
+  "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-verordnung-ueber-die-ausbildung-und-pruefung-fuer-die-laufbahn-des-0": "29220",
+  "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-verordnung-ueber-die-ausbildung-und-pruefung-fuer-die-laufbahn-des-1": "30179",
+  "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-verordnung-ueber-die-ausbildung-und-pruefung-fuer-fachlehrerinnen": "31559",
   "https://recht.nrw.de/lrgv/rechtsverordnung/03042025-verordnung-ueber-die-einrichtung-eines-commercial-courts-und-von": "34352",
   "https://recht.nrw.de/lrgv/rechtsverordnung/03052024-verordnung-ueber-die-zustaendigkeit-fuer-die-verfolgung-und-ahndung": "34070",
   "https://recht.nrw.de/lrgv/rechtsverordnung/03072020-verordnung-zur-durchfuehrung-des-wirtschafts-portal-gesetzes": "32725",
@@ -5618,7 +5638,6 @@
   "https://recht.nrw.de/lrgv/rechtsverordnung/06052026-pflegeberufezustaendigkeitsverordnung-pflbzustvo": "32246",
   "https://recht.nrw.de/lrgv/rechtsverordnung/06052026-verordnung-zur-regelung-von-zustaendigkeiten-und-verfahren-auf-dem": "29740",
   "https://recht.nrw.de/lrgv/rechtsverordnung/06052026-verordnung-zur-uebertragung-von-aufgaben-auf-die-nrwbank-als": "34208",
-  "https://recht.nrw.de/lrgv/rechtsverordnung/06072017-verordnung-ueber-die-ausbildung-und-pruefung-fuer-den-archivdienst": "31925",
   "https://recht.nrw.de/lrgv/rechtsverordnung/06122014-verordnung-ueber-zustaendigkeiten-auf-dem-gebiet-der-sozialen": "27735",
   "https://recht.nrw.de/lrgv/rechtsverordnung/06122018-verordnung-ueber-zustaendigkeiten-auf-dem-gebiet-der-beschraenkung": "32288",
   "https://recht.nrw.de/lrgv/rechtsverordnung/06122024-verordnung-ueber-zustaendigkeiten-im-auslaenderwesen-zustavo": "32503",
@@ -5643,9 +5662,6 @@
   "https://recht.nrw.de/lrgv/rechtsverordnung/07112025-verordnung-ueber-zustaendigkeiten-im-bereich-strassenverkehr-und": "31595",
   "https://recht.nrw.de/lrgv/rechtsverordnung/07122023-verordnung-zur-durchfuehrung-der-fortbildungspruefung-zur": "33940",
   "https://recht.nrw.de/lrgv/rechtsverordnung/08062022-verordnung-ueber-die-dienst-und-geschaeftsverhaeltnisse-der": "33523",
-  "https://recht.nrw.de/lrgv/rechtsverordnung/08082024-verordnung-ueber-die-ausbildung-und-pruefung-fuer-die-laufbahn-der": "27264",
-  "https://recht.nrw.de/lrgv/rechtsverordnung/08082024-verordnung-ueber-die-ausbildung-und-pruefung-fuer-die-laufbahn-der-0": "27263",
-  "https://recht.nrw.de/lrgv/rechtsverordnung/08092026-ausbildungsverordnung-vollzugs-und-verwaltungsdienst-21-avo-vvd-21": "34047",
   "https://recht.nrw.de/lrgv/rechtsverordnung/08092026-gesundheitsfachberufe-studiengangsverordnung-gbstvo": "34637",
   "https://recht.nrw.de/lrgv/rechtsverordnung/08092026-hochschuleigenbau-verordnung-hebvo": "34638",
   "https://recht.nrw.de/lrgv/rechtsverordnung/08092026-hsjustiz-leistungsbezuegeverordnung-hsjustiz-leistbvo": "29177",
@@ -5667,15 +5683,12 @@
   "https://recht.nrw.de/lrgv/rechtsverordnung/09122020-verordnung-ueber-beamten-und-disziplinarrechtliche-zustaendigkeiten": "31423",
   "https://recht.nrw.de/lrgv/rechtsverordnung/09122020-verordnung-zur-bestimmung-der-fuer-die-verfolgung-und-ahndung-von": "32892",
   "https://recht.nrw.de/lrgv/rechtsverordnung/09122021-verordnung-ueber-die-ausbildung-und-pruefung-fuer-die-aemtergruppe": "33321",
-  "https://recht.nrw.de/lrgv/rechtsverordnung/09122025-ausbildungs-und-pruefungsverordnung-agrar-22-vap-22-agrd": "34139",
-  "https://recht.nrw.de/lrgv/rechtsverordnung/09122025-ausbildungs-und-pruefungsverordnung-umwelt-22-vap-u-22": "32228",
   "https://recht.nrw.de/lrgv/rechtsverordnung/09122025-beamtenzustaendigkeitsverordnung-munv-beamtzustvo-munv": "31740",
   "https://recht.nrw.de/lrgv/rechtsverordnung/09122025-beratungsverordnung-beratvo": "29125",
   "https://recht.nrw.de/lrgv/rechtsverordnung/09122025-drug-checking-verordnung-nrw-drugcheckvo-nrw": "34495",
   "https://recht.nrw.de/lrgv/rechtsverordnung/09122025-kormoranverordnung-nordrhein-westfalen-kormoran-vo-nrw": "32178",
   "https://recht.nrw.de/lrgv/rechtsverordnung/09122025-landesjagdgesetzdurchfuehrungsverordnung-dvo-ljg-nrw": "30073",
   "https://recht.nrw.de/lrgv/rechtsverordnung/09122025-ordnungsbehoerdliche-verordnung-zur-durchfuehrung-des": "28375",
-  "https://recht.nrw.de/lrgv/rechtsverordnung/09122025-verordnung-ueber-ausbildung-und-pruefung-amtlicher": "29799",
   "https://recht.nrw.de/lrgv/rechtsverordnung/09122025-verordnung-ueber-den-betrieb-von-drogenkonsumraeumen": "28067",
   "https://recht.nrw.de/lrgv/rechtsverordnung/09122025-verordnung-ueber-die-ausbildung-und-pruefung-zur": "28991",
   "https://recht.nrw.de/lrgv/rechtsverordnung/09122025-verordnung-ueber-die-ausbildung-und-pruefung-zur-amtlichen": "29500",
@@ -5701,7 +5714,6 @@
   "https://recht.nrw.de/lrgv/rechtsverordnung/11122025-verordnung-ueber-die-pruefung-elektrischer-anlagen": "32777",
   "https://recht.nrw.de/lrgv/rechtsverordnung/11122025-zustaendigkeitsverordnung-agrarfoerderung-zustvo-afoe": "33926",
   "https://recht.nrw.de/lrgv/rechtsverordnung/12062021-verordnung-zur-uebertragung-von-befugnissen-nach-den-ssss-57-bis-59": "33131",
-  "https://recht.nrw.de/lrgv/rechtsverordnung/12062024-verordnung-ueber-die-ausbildung-und-pruefung-fuer-die-laufbahn-des": "30845",
   "https://recht.nrw.de/lrgv/rechtsverordnung/12062026-erprobungsverordnung-zivilgerichtliches-online-verfahren-erpvo-zov": "34605",
   "https://recht.nrw.de/lrgv/rechtsverordnung/12062026-verordnung-ueber-die-schiedsstelle-nach-ss-36-des": "32380",
   "https://recht.nrw.de/lrgv/rechtsverordnung/12072014-neufassung-der-zustaendigkeits-und-verfahrensordnung-zum": "27757",
@@ -5740,7 +5752,6 @@
   "https://recht.nrw.de/lrgv/rechtsverordnung/14072026-lehramtszugangsverordnung-lzv": "31558",
   "https://recht.nrw.de/lrgv/rechtsverordnung/14092016-verordnung-zur-durchfuehrung-des-gesetzes-ueber-die-pruefung-der": "26517",
   "https://recht.nrw.de/lrgv/rechtsverordnung/14092016-verordnung-zur-regelung-von-zustaendigkeiten-nach-dem": "31634",
-  "https://recht.nrw.de/lrgv/rechtsverordnung/14092024-verordnung-ueber-die-ausbildung-und-pruefung-fuer-die-laufbahn-des": "29220",
   "https://recht.nrw.de/lrgv/rechtsverordnung/14102015-landesfamilienkassenverordnung-nordrhein-westfalen": "28757",
   "https://recht.nrw.de/lrgv/rechtsverordnung/14102020-verordnung-zur-einrichtung-einer-haertefallkommission-nach-ss-23a": "28938",
   "https://recht.nrw.de/lrgv/rechtsverordnung/14112015-verordnung-ueber-die-zuordnung-der-aemter-der-hauptamtlichen": "32413",
@@ -5896,7 +5907,6 @@
   "https://recht.nrw.de/lrgv/rechtsverordnung/23122014-verordnung-ueber-die-errichtung-und-organisation-der-unfallkasse": "29448",
   "https://recht.nrw.de/lrgv/rechtsverordnung/23122014-verordnung-ueber-die-zustaendigkeit-fuer-die-verfolgung-und-ahndung": "26678",
   "https://recht.nrw.de/lrgv/rechtsverordnung/24022022-ordnungsbehoerdliche-verordnung-zur-umsetzung-der-richtlinie-eu": "31328",
-  "https://recht.nrw.de/lrgv/rechtsverordnung/24032016-verordnung-ueber-die-ausbildung-und-pruefung-fuer-die-laufbahn-des": "30179",
   "https://recht.nrw.de/lrgv/rechtsverordnung/24032020-verordnung-ueber-die-berufliche-entwicklung-durch-qualifizierung": "31273",
   "https://recht.nrw.de/lrgv/rechtsverordnung/24032020-verordnung-ueber-die-ermaechtigung-des-ministeriums-der-justiz-zum": "32624",
   "https://recht.nrw.de/lrgv/rechtsverordnung/24062026-verordnung-qualifizierungsaufstieg-stav-voqualia-stav": "33525",
@@ -5909,7 +5919,6 @@
   "https://recht.nrw.de/lrgv/rechtsverordnung/25032022-verordnung-ueber-die-bestimmung-von-polizeipraesidien-zu": "30873",
   "https://recht.nrw.de/lrgv/rechtsverordnung/25042026-allgemeine-verwaltungsgebuehrenordnung-nrw-avwgebo-nrw": "33844",
   "https://recht.nrw.de/lrgv/rechtsverordnung/25092012-verordnung-ueber-die-festsetzung-des-laermschutzbereichs-fuer-den": "30665",
-  "https://recht.nrw.de/lrgv/rechtsverordnung/25092026-rechtspflegerausbildungsordnung-rpflao": "32257",
   "https://recht.nrw.de/lrgv/rechtsverordnung/25092026-verordnung-ueber-die-ausbildung-und-pruefung-zur-staatlich": "29077",
   "https://recht.nrw.de/lrgv/rechtsverordnung/25112016-verordnung-ueber-den-nationalpark-eifel-np-vo-eifel": "28360",
   "https://recht.nrw.de/lrgv/rechtsverordnung/25112016-verordnung-ueber-die-fuehrung-eines-oekokontos-nach-ss-32-des": "29583",
@@ -5965,7 +5974,6 @@
   "https://recht.nrw.de/lrgv/rechtsverordnung/28012025-meldeverordnung-meldevo": "34520",
   "https://recht.nrw.de/lrgv/rechtsverordnung/28012026-kibiz-mittelverteilungsverordnung-2026-mittelvertvo-2026": "34521",
   "https://recht.nrw.de/lrgv/rechtsverordnung/28012026-ordnung-zur-berufsbegleitenden-ausbildung-von-seiteneinsteigerinnen": "29930",
-  "https://recht.nrw.de/lrgv/rechtsverordnung/28012026-verordnung-ueber-die-ausbildung-und-pruefung-fuer-fachlehrerinnen": "31559",
   "https://recht.nrw.de/lrgv/rechtsverordnung/28032024-verordnung-ueber-zustaendigkeiten-nach-dem-graebergesetz": "27482",
   "https://recht.nrw.de/lrgv/rechtsverordnung/28032024-verordnung-ueber-zustaendigkeiten-nach-dem-stasi-unterlagen-gesetz": "27761",
   "https://recht.nrw.de/lrgv/rechtsverordnung/28042005-grundsteuer-anerkennungsverordnung": "26722",
@@ -5982,12 +5990,10 @@
   "https://recht.nrw.de/lrgv/rechtsverordnung/28042022-verordnung-zur-durchfuehrung-des-landesplanungsgesetzes": "30182",
   "https://recht.nrw.de/lrgv/rechtsverordnung/28042023-verordnung-zur-regelung-der-zustaendigkeiten-fuer-die-verfolgung-und": "33763",
   "https://recht.nrw.de/lrgv/rechtsverordnung/28052014-verordnung-zur-regelung-von-zustaendigkeiten-nach-dem-gesetz-ueber": "29884",
-  "https://recht.nrw.de/lrgv/rechtsverordnung/28052021-verordnung-ueber-die-ausbildung-und-pruefung-fuer-die-laufbahn-des-0": "31578",
   "https://recht.nrw.de/lrgv/rechtsverordnung/28052021-verordnung-ueber-die-gewaehrung-von-jubilaeumszuwendungen-die": "31739",
   "https://recht.nrw.de/lrgv/rechtsverordnung/28062025-kommunalwahlordnung-kwahlo": "26521",
   "https://recht.nrw.de/lrgv/rechtsverordnung/28072023-verordnung-ueber-die-eingruppierung-der-kommunalen-wahlbeamtinnen": "27350",
   "https://recht.nrw.de/lrgv/rechtsverordnung/28112025-pruefungs-und-schlichtungsverordnung-psvo": "30228",
-  "https://recht.nrw.de/lrgv/rechtsverordnung/28122023-verordnung-ueber-die-ausbildung-und-pruefung-fuer-die-aemtergruppe-0": "32344",
   "https://recht.nrw.de/lrgv/rechtsverordnung/28122023-verordnung-zur-bestimmung-der-lebens-oder-verteidigungswichtigen": "33952",
   "https://recht.nrw.de/lrgv/rechtsverordnung/29022024-verordnung-ueber-die-ausbildung-und-pruefung-fuer-die-aemtergruppe": "30286",
   "https://recht.nrw.de/lrgv/rechtsverordnung/29022024-verordnung-ueber-die-zustaendigkeiten-nach-dem-buergerenergiegesetz": "34024",
@@ -6036,7 +6042,6 @@
   "https://recht.nrw.de/lrgv/rechtsverordnung/31052007-verordnung-ueber-die-qualitaetsanalyse-schulen-nordrhein-westfalen": "29315",
   "https://recht.nrw.de/lrgv/rechtsverordnung/31052022-verordnung-zur-weiteren-verlaengerung-der-zulaessigen": "33521",
   "https://recht.nrw.de/lrgv/rechtsverordnung/31072025-verordnung-ueber-die-kapazitaetsermittlung-die-curricularnormwerte": "27631",
-  "https://recht.nrw.de/lrgv/rechtsverordnung/31082024-verordnung-ueber-die-ausbildung-und-pruefung-der-justizfachwirtinnen": "32448",
   "https://recht.nrw.de/lrgv/rechtsverordnung/31082024-verordnung-zur-sicherstellung-der-hausaerztlichen-versorgung": "32361",
   "https://recht.nrw.de/lrgv/rechtsverordnung/31102012-verordnung-ueber-einigungsstellen-zur-beilegung-von-buergerlichen": "26671",
   "https://recht.nrw.de/lrgv/rechtsverordnung/31122013-verordnung-ueber-die-bestimmung-der-sitze-und-bezirke-der": "29040",

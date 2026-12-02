@@ -1,4 +1,21 @@
-Nordrhein-Westfalen Stand 2026-12-01: 0 geändert, 0 neu, 0 entfernt
+Nordrhein-Westfalen Stand 2026-12-02: 16 geändert, 1 neu, 0 entfernt
 
+- APOWD: Fassung gültig ab 02.12.2026
+- APO JFW NRW: Fassung gültig ab 02.12.2026
+- AVO VVD 2.1: Fassung gültig ab 02.12.2026
+- VAP FD 2.2: Fassung gültig ab 02.12.2026
+- RpflAO: Fassung gültig ab 02.12.2026
+- APOVD1.2: Fassung gültig ab 02.12.2026
+- VAPaF: Fassung gültig ab 02.12.2026
+- VAP 2.2-AgrD: Fassung gültig ab 02.12.2026
+- VAP FD 2.1: Fassung gültig ab 02.12.2026
+- APOAA: Fassung gültig ab 02.12.2026
+- VAP U 2.2: Fassung gültig ab 02.12.2026
+- VAP L 2.2: Fassung gültig ab 02.12.2026
+- VAP U 2.1: Fassung gültig ab 02.12.2026
+- VAPgA: Fassung gültig ab 02.12.2026
+- VAP ArchD: Fassung gültig ab 02.12.2026
+- APO FLFS: Fassung gültig ab 02.12.2026
+- neu: LWPVO (Verordnung zur Regelung des Belastungsausgleichs für die Fortschreibung der Wärmepläne im Rahmen des Landeswärmplanungsgesetzes NRW)
 
 Nicht abrufbar (6): nw-27028, nw-27789, nw-28965, nw-30850, nw-33132, nw-34234
