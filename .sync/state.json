@@ -2812,7 +2812,7 @@
    "next_version_from": null
   },
   "nw-31002": {
-   "lastmod": "2014-01-01",
+   "lastmod": "2026-12-02",
    "next_version_from": null
   },
   "nw-31024": {
@@ -4834,6 +4834,10 @@
   "nw-34682": {
    "lastmod": "2026-12-02",
    "next_version_from": null
+  },
+  "nw-34684": {
+   "lastmod": "2026-12-04",
+   "next_version_from": "2027-08-01"
   }
  },
  "cache": {
@@ -5360,7 +5364,6 @@
   "https://recht.nrw.de/lrgv/rechtsverordnung/01012008-verordnung-ueber-zustaendigkeiten-nach-dem-gesetz-zur-foerderung-der": "27050",
   "https://recht.nrw.de/lrgv/rechtsverordnung/01012012-verordnung-ueber-die-bestimmung-grosser-kreisangehoeriger-staedte": "27470",
   "https://recht.nrw.de/lrgv/rechtsverordnung/01012013-verordnung-zur-bestimmung-des-zentralen-vollstreckungsgerichts": "30688",
-  "https://recht.nrw.de/lrgv/rechtsverordnung/01012014-verordnung-ueber-die-ernennung-entlassung-und-zurruhesetzung-der": "31002",
   "https://recht.nrw.de/lrgv/rechtsverordnung/01012015-verordnung-des-landes-nordrhein-westfalen-ueber-die": "31205",
   "https://recht.nrw.de/lrgv/rechtsverordnung/01012015-verordnung-ueber-die-industrie-und-handelskammern-im-lande-nordrhein": "31264",
   "https://recht.nrw.de/lrgv/rechtsverordnung/01012015-verordnung-ueber-die-verguetung-fuer-beamte-im-vollstreckungsdienst": "32410",
@@ -5582,6 +5585,7 @@
   "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-verordnung-ueber-die-ausbildung-und-pruefung-fuer-die-laufbahn-des-0": "29220",
   "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-verordnung-ueber-die-ausbildung-und-pruefung-fuer-die-laufbahn-des-1": "30179",
   "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-verordnung-ueber-die-ausbildung-und-pruefung-fuer-fachlehrerinnen": "31559",
+  "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-verordnung-ueber-die-ernennung-entlassung-und-zurruhesetzung-der": "31002",
   "https://recht.nrw.de/lrgv/rechtsverordnung/03042025-verordnung-ueber-die-einrichtung-eines-commercial-courts-und-von": "34352",
   "https://recht.nrw.de/lrgv/rechtsverordnung/03052024-verordnung-ueber-die-zustaendigkeit-fuer-die-verfolgung-und-ahndung": "34070",
   "https://recht.nrw.de/lrgv/rechtsverordnung/03072020-verordnung-zur-durchfuehrung-des-wirtschafts-portal-gesetzes": "32725",
@@ -5612,6 +5616,7 @@
   "https://recht.nrw.de/lrgv/rechtsverordnung/04082026-verordnung-zum-studiumsqualitaetsgesetz": "30313",
   "https://recht.nrw.de/lrgv/rechtsverordnung/04082026-verordnung-zur-erhebung-der-studienerfolgsstatistik-hochschulen": "32981",
   "https://recht.nrw.de/lrgv/rechtsverordnung/04122008-verordnung-zur-bestimmung-von-zustaendigkeiten-nach-dem-gesetz-zur": "28318",
+  "https://recht.nrw.de/lrgv/rechtsverordnung/04122026-belastungsausgleichsverordnung-elternbeitragsfreiheit-bagvo-ebf": "34684",
   "https://recht.nrw.de/lrgv/rechtsverordnung/05012019-ordnungsbehoerdliche-verordnung-ueber-den-verkehr-und-den": "28018",
   "https://recht.nrw.de/lrgv/rechtsverordnung/05022021-verordnung-ueber-die-festsetzung-des-laermschutzbereichs-fuer-den": "30553",
   "https://recht.nrw.de/lrgv/rechtsverordnung/05022021-verordnung-ueber-die-festsetzung-von-zulassungszahlen-und-die": "32954",
