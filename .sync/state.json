@@ -836,7 +836,7 @@
    "next_version_from": null
   },
   "nw-27252": {
-   "lastmod": "2005-04-28",
+   "lastmod": "2026-12-04",
    "next_version_from": null
   },
   "nw-27258": {
@@ -2328,7 +2328,7 @@
    "next_version_from": null
   },
   "nw-29990": {
-   "lastmod": "2019-07-24",
+   "lastmod": "2026-12-04",
    "next_version_from": null
   },
   "nw-29992": {
@@ -2812,7 +2812,7 @@
    "next_version_from": null
   },
   "nw-31002": {
-   "lastmod": "2026-12-02",
+   "lastmod": "2026-12-04",
    "next_version_from": null
   },
   "nw-31024": {
@@ -5585,7 +5585,6 @@
   "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-verordnung-ueber-die-ausbildung-und-pruefung-fuer-die-laufbahn-des-0": "29220",
   "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-verordnung-ueber-die-ausbildung-und-pruefung-fuer-die-laufbahn-des-1": "30179",
   "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-verordnung-ueber-die-ausbildung-und-pruefung-fuer-fachlehrerinnen": "31559",
-  "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-verordnung-ueber-die-ernennung-entlassung-und-zurruhesetzung-der": "31002",
   "https://recht.nrw.de/lrgv/rechtsverordnung/03042025-verordnung-ueber-die-einrichtung-eines-commercial-courts-und-von": "34352",
   "https://recht.nrw.de/lrgv/rechtsverordnung/03052024-verordnung-ueber-die-zustaendigkeit-fuer-die-verfolgung-und-ahndung": "34070",
   "https://recht.nrw.de/lrgv/rechtsverordnung/03072020-verordnung-zur-durchfuehrung-des-wirtschafts-portal-gesetzes": "32725",
@@ -5617,6 +5616,9 @@
   "https://recht.nrw.de/lrgv/rechtsverordnung/04082026-verordnung-zur-erhebung-der-studienerfolgsstatistik-hochschulen": "32981",
   "https://recht.nrw.de/lrgv/rechtsverordnung/04122008-verordnung-zur-bestimmung-von-zustaendigkeiten-nach-dem-gesetz-zur": "28318",
   "https://recht.nrw.de/lrgv/rechtsverordnung/04122026-belastungsausgleichsverordnung-elternbeitragsfreiheit-bagvo-ebf": "34684",
+  "https://recht.nrw.de/lrgv/rechtsverordnung/04122026-gewerberechtsverordnung-gewrv": "29990",
+  "https://recht.nrw.de/lrgv/rechtsverordnung/04122026-verordnung-ueber-die-ernennung-entlassung-und-zurruhesetzung-der": "31002",
+  "https://recht.nrw.de/lrgv/rechtsverordnung/04122026-verordnung-ueber-die-ernennung-entlassung-und-zurruhesetzung-von": "27252",
   "https://recht.nrw.de/lrgv/rechtsverordnung/05012019-ordnungsbehoerdliche-verordnung-ueber-den-verkehr-und-den": "28018",
   "https://recht.nrw.de/lrgv/rechtsverordnung/05022021-verordnung-ueber-die-festsetzung-des-laermschutzbereichs-fuer-den": "30553",
   "https://recht.nrw.de/lrgv/rechtsverordnung/05022021-verordnung-ueber-die-festsetzung-von-zulassungszahlen-und-die": "32954",
@@ -5915,7 +5917,6 @@
   "https://recht.nrw.de/lrgv/rechtsverordnung/24032020-verordnung-ueber-die-berufliche-entwicklung-durch-qualifizierung": "31273",
   "https://recht.nrw.de/lrgv/rechtsverordnung/24032020-verordnung-ueber-die-ermaechtigung-des-ministeriums-der-justiz-zum": "32624",
   "https://recht.nrw.de/lrgv/rechtsverordnung/24062026-verordnung-qualifizierungsaufstieg-stav-voqualia-stav": "33525",
-  "https://recht.nrw.de/lrgv/rechtsverordnung/24072019-verordnung-zur-uebertragung-von-ermaechtigungen-zur-regelung-von": "29990",
   "https://recht.nrw.de/lrgv/rechtsverordnung/24072020-verordnung-ueber-die-durchfuehrung-von-buergerbegehren-und": "28728",
   "https://recht.nrw.de/lrgv/rechtsverordnung/24072020-verordnung-zur-durchfuehrung-des-gesetzes-zur-regelung-der": "30560",
   "https://recht.nrw.de/lrgv/rechtsverordnung/24092011-pruefkostenverordnung-fuer-die-gesetzliche-krankenversicherung-und": "27028",
@@ -5985,7 +5986,6 @@
   "https://recht.nrw.de/lrgv/rechtsverordnung/28042005-verordnung-ueber-den-sitz-und-die-bezeichnung-der-staatlichen": "26729",
   "https://recht.nrw.de/lrgv/rechtsverordnung/28042005-verordnung-ueber-die-bestimmung-der-freigrenze-nach-dem": "26945",
   "https://recht.nrw.de/lrgv/rechtsverordnung/28042005-verordnung-ueber-die-bestimmung-der-verwaltungsbeamten-fuer-die": "26611",
-  "https://recht.nrw.de/lrgv/rechtsverordnung/28042005-verordnung-ueber-die-ernennung-entlassung-und-zurruhesetzung-von": "27252",
   "https://recht.nrw.de/lrgv/rechtsverordnung/28042005-verordnung-ueber-die-zustaendigen-behoerden-nach-ss-2-abs-2-ss-14": "26663",
   "https://recht.nrw.de/lrgv/rechtsverordnung/28042005-verordnung-ueber-zustaendigkeiten-auf-dem-gebiet-des": "27739",
   "https://recht.nrw.de/lrgv/rechtsverordnung/28042005-verordnung-ueber-zustaendigkeiten-bei-schwangerschaftsberatung-und": "27414",
