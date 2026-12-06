@@ -1,7 +1,4 @@
-Nordrhein-Westfalen Stand 2026-12-05: 3 geändert, 0 neu, 0 entfernt
+Nordrhein-Westfalen Stand 2026-12-06: 0 geändert, 0 neu, 0 entfernt
 
-- ErnennungsVO: Fassung gültig ab 04.12.2026
-- 27252: Fassung gültig ab 04.12.2026
-- GewRV: Fassung gültig ab 04.12.2026
 
 Nicht abrufbar (6): nw-27028, nw-27789, nw-28965, nw-30850, nw-33132, nw-34234
