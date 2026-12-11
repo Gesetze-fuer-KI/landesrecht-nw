@@ -3287,10 +3287,6 @@
    "lastmod": "2017-03-22",
    "next_version_from": null
   },
-  "nw-31802": {
-   "lastmod": "2021-06-22",
-   "next_version_from": null
-  },
   "nw-31803": {
    "lastmod": "2017-11-01",
    "next_version_from": null
@@ -3324,7 +3320,7 @@
    "next_version_from": null
   },
   "nw-31866": {
-   "lastmod": "2017-05-27",
+   "lastmod": "2026-12-11",
    "next_version_from": null
   },
   "nw-31867": {
@@ -4516,7 +4512,7 @@
    "next_version_from": null
   },
   "nw-34315": {
-   "lastmod": "2026-10-02",
+   "lastmod": "2026-12-11",
    "next_version_from": null
   },
   "nw-34316": {
@@ -4838,6 +4834,14 @@
   "nw-34684": {
    "lastmod": "2026-12-04",
    "next_version_from": "2027-08-01"
+  },
+  "nw-34687": {
+   "lastmod": "2026-12-11",
+   "next_version_from": null
+  },
+  "nw-34688": {
+   "lastmod": "2026-12-11",
+   "next_version_from": null
   }
  },
  "cache": {
@@ -5567,7 +5571,6 @@
   "https://recht.nrw.de/lrgv/rechtsverordnung/02042021-verordnung-ueber-den-betrieb-gemeindlicher-krankenhaeuser-fuer-das": "29905",
   "https://recht.nrw.de/lrgv/rechtsverordnung/02072021-verordnung-zur-ausfuehrung-des-ss-97-abs-4-schulgesetz": "28949",
   "https://recht.nrw.de/lrgv/rechtsverordnung/02072025-verordnung-zur-datenmeldung-der-teilnahme": "29685",
-  "https://recht.nrw.de/lrgv/rechtsverordnung/02102026-egrundakten-einfuehrungsverordnung-nrw-egruvo-nrw": "34315",
   "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-ausbildungs-und-pruefungsverordnung-agrar-22-vap-22-agrd": "34139",
   "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-ausbildungs-und-pruefungsverordnung-umwelt-22-vap-u-22": "32228",
   "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-ausbildungs-und-pruefungsverordnung-umwelttechnischer-dienst-21-vap": "34650",
@@ -5720,6 +5723,10 @@
   "https://recht.nrw.de/lrgv/rechtsverordnung/11122025-durchfuehrungsverordnung-pflanze-dvopflanze": "34477",
   "https://recht.nrw.de/lrgv/rechtsverordnung/11122025-verordnung-ueber-die-pruefung-elektrischer-anlagen": "32777",
   "https://recht.nrw.de/lrgv/rechtsverordnung/11122025-zustaendigkeitsverordnung-agrarfoerderung-zustvo-afoe": "33926",
+  "https://recht.nrw.de/lrgv/rechtsverordnung/11122026-egrundakten-einfuehrungsverordnung-nrw-egruvo-nrw": "34315",
+  "https://recht.nrw.de/lrgv/rechtsverordnung/11122026-landesverordnung-freiwillige-feuerwehr-voff-nrw": "31866",
+  "https://recht.nrw.de/lrgv/rechtsverordnung/11122026-laufbahnverordnung-feuerwehr-lvofeu": "34687",
+  "https://recht.nrw.de/lrgv/rechtsverordnung/11122026-mid-aufgabenuebertragungsverordnung-mid-auevo": "34688",
   "https://recht.nrw.de/lrgv/rechtsverordnung/12062021-verordnung-zur-uebertragung-von-befugnissen-nach-den-ssss-57-bis-59": "33131",
   "https://recht.nrw.de/lrgv/rechtsverordnung/12062026-erprobungsverordnung-zivilgerichtliches-online-verfahren-erpvo-zov": "34605",
   "https://recht.nrw.de/lrgv/rechtsverordnung/12062026-verordnung-ueber-die-schiedsstelle-nach-ss-36-des": "32380",
@@ -5897,7 +5904,6 @@
   "https://recht.nrw.de/lrgv/rechtsverordnung/22052025-verordnung-zur-uebertragung-von-befugnissen-nach-den-ssss-57-bis-59": "34388",
   "https://recht.nrw.de/lrgv/rechtsverordnung/22062021-verordnung-ueber-die-amtliche-grundstueckswertermittlung-nordrhein": "32904",
   "https://recht.nrw.de/lrgv/rechtsverordnung/22062021-verordnung-ueber-die-ausbildung-und-pruefung-fuer-die-laufbahn-des": "33141",
-  "https://recht.nrw.de/lrgv/rechtsverordnung/22062021-verordnung-ueber-die-laufbahnen-der-beamtinnen-und-beamten-des": "31802",
   "https://recht.nrw.de/lrgv/rechtsverordnung/22062021-verordnung-ueber-die-zentrale-kaufpreissammlung-der-amtlichen": "31777",
   "https://recht.nrw.de/lrgv/rechtsverordnung/22102020-verordnung-ueber-die-festsetzung-des-laermschutzbereichs-fuer-den": "30910",
   "https://recht.nrw.de/lrgv/rechtsverordnung/22102026-gerichtsvollzieherverguetungsverordnung-gvvergvo": "31196",
@@ -5959,7 +5965,6 @@
   "https://recht.nrw.de/lrgv/rechtsverordnung/27012017-verordnung-zur-verleihung-der-rechte-einer-koerperschaft-des": "31743",
   "https://recht.nrw.de/lrgv/rechtsverordnung/27042013-verordnung-ueber-beamtenrechtliche-und-disziplinarrechtliche": "30793",
   "https://recht.nrw.de/lrgv/rechtsverordnung/27042021-verordnung-zur-durchfuehrung-des-kinderbildungsgesetzes": "32623",
-  "https://recht.nrw.de/lrgv/rechtsverordnung/27052017-verordnung-ueber-das-ehrenamt-den-freiwilligen-feuerwehren-im-land": "31866",
   "https://recht.nrw.de/lrgv/rechtsverordnung/27052017-verordnung-zur-bestimmung-der-fuer-die-verfolgung-und-ahndung-von": "31024",
   "https://recht.nrw.de/lrgv/rechtsverordnung/27072013-verordnung-ueber-die-nach-dem-gesetz-ueber-die-beschraenkung-von": "26698",
   "https://recht.nrw.de/lrgv/rechtsverordnung/27072013-verordnung-ueber-umzugskostenentschaedigung-tagegelder-und": "26512",
