@@ -1,9 +1,4 @@
-Nordrhein-Westfalen Stand 2026-12-11: 2 geändert, 2 neu, 1 entfernt
+Nordrhein-Westfalen Stand 2026-12-12: 0 geändert, 0 neu, 0 entfernt
 
-- eGruVO NRW: Fassung gültig ab 11.12.2026
-- VOFF NRW: Fassung gültig ab 11.12.2026
-- neu: LVOFeu (Verordnung über die Laufbahnen der Beamtinnen und Beamten des feuerwehrtechnischen Dienstes im Land Nordrhein-Westfalen)
-- neu: MID-AÜVO (Verordnung zur Übertragung von Aufgaben der Bewilligungsbehörde gemäß den Richtlinien Mittelstand Innovativ & Digital auf die NRW.BANK)
-- entfernt: nw-31802
 
 Nicht abrufbar (6): nw-27028, nw-27789, nw-28965, nw-30850, nw-33132, nw-34234
