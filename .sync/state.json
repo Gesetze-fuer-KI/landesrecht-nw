@@ -4842,6 +4842,11 @@
   "nw-34688": {
    "lastmod": "2026-12-11",
    "next_version_from": null
+  },
+  "nw-34694": {
+   "lastmod": null,
+   "next_version_from": "2026-12-15",
+   "waiting": true
   }
  },
  "cache": {
@@ -5173,6 +5178,7 @@
   "https://recht.nrw.de/lrgv/gesetz/15122021-gesetz-zur-regelung-eines-kostenfolgeabschaetzungs-und-eines": "28726",
   "https://recht.nrw.de/lrgv/gesetz/15122022-gesetz-zur-freistellung-von-arbeitnehmern-zum-zwecke-der-beruflichen-und": "27017",
   "https://recht.nrw.de/lrgv/gesetz/15122022-gesetz-zur-isolierung-der-aus-der-covid-19-pandemie-und-dem-krieg-gegen-die": "32797",
+  "https://recht.nrw.de/lrgv/gesetz/15122026-berichts-und-dokumentationspflichtenaussetzungsgesetz-nrw-bdag-nrw": "34694",
   "https://recht.nrw.de/lrgv/gesetz/16012026-gesetz-zu-der-dritten-zusatzvereinbarung-zu-dem-vertrag-zwischen-dem-land": "34498",
   "https://recht.nrw.de/lrgv/gesetz/16012026-informationssicherheitsgesetz-nordrhein-westfalen-infosig-nrw": "34496",
   "https://recht.nrw.de/lrgv/gesetz/16012026-strafrechtsbezogenes-unterbringungsgesetz-nrw-strug-nrw": "33362",
