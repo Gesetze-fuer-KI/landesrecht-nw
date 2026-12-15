@@ -23,6 +23,10 @@
    "lastmod": "2026-11-13",
    "next_version_from": null
   },
+  "nw-15122026-kommunales-regelbefreiungsgesetz-kommbefrg": {
+   "lastmod": "2026-12-15",
+   "next_version_from": null
+  },
   "nw-25112026-buergerenergiefonds-aufgabenuebertragungsverordnung": {
    "lastmod": "2026-11-25",
    "next_version_from": null
@@ -3160,8 +3164,8 @@
    "next_version_from": null
   },
   "nw-31589": {
-   "lastmod": "2026-08-04",
-   "next_version_from": "2027-01-01"
+   "lastmod": "2026-12-15",
+   "next_version_from": null
   },
   "nw-31590": {
    "lastmod": "2026-08-01",
@@ -4075,10 +4079,6 @@
    "lastmod": "2022-05-13",
    "next_version_from": null
   },
-  "nw-33514": {
-   "lastmod": "2023-12-30",
-   "next_version_from": null
-  },
   "nw-33518": {
    "lastmod": "2026-10-22",
    "next_version_from": null
@@ -4436,8 +4436,8 @@
    "next_version_from": null
   },
   "nw-34222": {
-   "lastmod": "2024-12-20",
-   "next_version_from": null
+   "lastmod": "2026-01-01",
+   "next_version_from": "2027-01-01"
   },
   "nw-34226": {
    "lastmod": "2024-12-20",
@@ -4843,10 +4843,13 @@
    "lastmod": "2026-12-11",
    "next_version_from": null
   },
-  "nw-34694": {
-   "lastmod": null,
-   "next_version_from": "2026-12-15",
-   "waiting": true
+  "nw-34695": {
+   "lastmod": "2026-12-15",
+   "next_version_from": "2027-01-01"
+  },
+  "nw-34696": {
+   "lastmod": "2026-12-15",
+   "next_version_from": null
   }
  },
  "cache": {
@@ -5111,7 +5114,6 @@
   "https://recht.nrw.de/lrgv/gesetz/04082026-kulturgesetzbuch-kulturgb-nrw": "33365",
   "https://recht.nrw.de/lrgv/gesetz/04082026-kunsthochschulgesetz-kunsthg": "29510",
   "https://recht.nrw.de/lrgv/gesetz/04082026-landesbeamtengesetz-lbg-nrw": "31588",
-  "https://recht.nrw.de/lrgv/gesetz/04082026-landesbesoldungsgesetz-lbesg-nrw": "31589",
   "https://recht.nrw.de/lrgv/gesetz/04082026-landesgleichstellungsgesetz-lgg": "27998",
   "https://recht.nrw.de/lrgv/gesetz/04082026-online-casinospiel-gesetz-nrw-ocg-nrw": "33444",
   "https://recht.nrw.de/lrgv/gesetz/04082026-personalvertretungsgesetz-fuer-das-land-nordrhein-westfalen": "27385",
@@ -5178,7 +5180,10 @@
   "https://recht.nrw.de/lrgv/gesetz/15122021-gesetz-zur-regelung-eines-kostenfolgeabschaetzungs-und-eines": "28726",
   "https://recht.nrw.de/lrgv/gesetz/15122022-gesetz-zur-freistellung-von-arbeitnehmern-zum-zwecke-der-beruflichen-und": "27017",
   "https://recht.nrw.de/lrgv/gesetz/15122022-gesetz-zur-isolierung-der-aus-der-covid-19-pandemie-und-dem-krieg-gegen-die": "32797",
-  "https://recht.nrw.de/lrgv/gesetz/15122026-berichts-und-dokumentationspflichtenaussetzungsgesetz-nrw-bdag-nrw": "34694",
+  "https://recht.nrw.de/lrgv/gesetz/15122026-belastungsausgleichsgesetz-mags-bag-mags": "34696",
+  "https://recht.nrw.de/lrgv/gesetz/15122026-kommunales-regelbefreiungsgesetz-kommbefrg": "15122026-kommunales-regelbefreiungsgesetz-kommbefrg",
+  "https://recht.nrw.de/lrgv/gesetz/15122026-landesbesoldungsgesetz-lbesg-nrw": "31589",
+  "https://recht.nrw.de/lrgv/gesetz/15122026-schriftformaufhebungsgesetz-nrw-sag-nrw": "34695",
   "https://recht.nrw.de/lrgv/gesetz/16012026-gesetz-zu-der-dritten-zusatzvereinbarung-zu-dem-vertrag-zwischen-dem-land": "34498",
   "https://recht.nrw.de/lrgv/gesetz/16012026-informationssicherheitsgesetz-nordrhein-westfalen-infosig-nrw": "34496",
   "https://recht.nrw.de/lrgv/gesetz/16012026-strafrechtsbezogenes-unterbringungsgesetz-nrw-strug-nrw": "33362",
@@ -5310,7 +5315,6 @@
   "https://recht.nrw.de/lrgv/gesetz/30112024-gesetz-ueber-den-verfassungsgerichtshof-fuer-das-land-nordrhein-westfalen": "26514",
   "https://recht.nrw.de/lrgv/gesetz/30122000-gesetz-zur-regelung-der-kosten-nach-dem-infektionsschutzgesetz-kog-ifsg": "28090",
   "https://recht.nrw.de/lrgv/gesetz/30122022-gesetz-zur-errichtung-eines-sondervermoegens-zur-finanzierung-aller-direkten": "33673",
-  "https://recht.nrw.de/lrgv/gesetz/30122023-gesetz-ueber-die-evaluierung-der-auswirkungen-des-gesetzes-zur-aenderung-des": "33514",
   "https://recht.nrw.de/lrgv/gesetz/30122023-gesetz-ueber-die-nrwbank-nrwbank-g": "28384",
   "https://recht.nrw.de/lrgv/gesetz/30122023-gesetz-ueber-die-rechtsanwaltsversorgung-ravg-nw": "26643",
   "https://recht.nrw.de/lrgv/gesetz/30122023-gesetz-ueber-die-versorgung-der-steuerberaterinnen-und-steuerberater-stbvg-nw": "27931",
@@ -5429,6 +5433,7 @@
   "https://recht.nrw.de/lrgv/rechtsverordnung/01012025-verordnung-zur-ausfuehrung-der-bundesnotarordnung": "27980",
   "https://recht.nrw.de/lrgv/rechtsverordnung/01012025-verordnung-zur-bestimmung-der-grossen-kreisangehoerigen-staedte-und": "27241",
   "https://recht.nrw.de/lrgv/rechtsverordnung/01012026-ausfuehrungsverordnung-vwvg-vo-vwvg-nrw": "29997",
+  "https://recht.nrw.de/lrgv/rechtsverordnung/01012026-besoldungszustaendigkeitsverordnung-nrw-beszvo-nrw": "34222",
   "https://recht.nrw.de/lrgv/rechtsverordnung/01012026-durchfuehrungsverordnung-hebammengesetz-dvo-hebg-nrw": "33440",
   "https://recht.nrw.de/lrgv/rechtsverordnung/01012026-eakten-verordnung-arbeitsgerichtsbarkeit-eaktvo-arbg": "32599",
   "https://recht.nrw.de/lrgv/rechtsverordnung/01012026-eakten-verordnung-finanzgerichtsbarkeit-eaktvo-fg": "31775",
@@ -5885,7 +5890,6 @@
   "https://recht.nrw.de/lrgv/rechtsverordnung/20122016-verordnung-zur-bestimmung-der-fuer-die-verfolgung-und-ahndung-von": "26689",
   "https://recht.nrw.de/lrgv/rechtsverordnung/20122018-verordnung-fuer-betriebliche-feuerwehren-vobfw": "32309",
   "https://recht.nrw.de/lrgv/rechtsverordnung/20122024-verordnung-ueber-die-berufliche-entwicklung-durch-qualifizierung": "31387",
-  "https://recht.nrw.de/lrgv/rechtsverordnung/20122024-verordnung-zur-bestimmung-der-besoldungsfestsetzungsbehoerden-des": "34222",
   "https://recht.nrw.de/lrgv/rechtsverordnung/20122024-verordnung-zur-bestimmung-der-versorgungsfestsetzungs-und": "34226",
   "https://recht.nrw.de/lrgv/rechtsverordnung/20122024-verordnung-zur-uebertragung-von-aufgaben-auf-die-nrwbank-im": "34221",
   "https://recht.nrw.de/lrgv/rechtsverordnung/21032026-tierseuchenbekaempfungsverordnung-tsbekvo": "26968",
