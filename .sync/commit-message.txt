@@ -1,10 +1,9 @@
-Nordrhein-Westfalen Stand 2026-12-15: 2 geändert, 3 neu, 1 entfernt
+Nordrhein-Westfalen Stand 2026-12-16: 5 geändert, 0 neu, 0 entfernt
 
-- LBesG NRW: Fassung gültig ab 15.12.2026
-- BesZVO NRW: Fassung gültig ab 01.01.2026
-- neu: KommBefrG (Gesetz zur erprobungsweisen Befreiung von Regelungen für kommunale Körperschaften)
-- neu: SaG NRW (Gesetz zur Aufhebung landesrechtlicher und kommunaler Schriftformerfordernisse in Nordrhein-Westfalen)
-- neu: BAG MAGS (Gesetz zur Regelung des Belastungsausgleichs nach § 2 Absatz 5 Satz 2 des Konnexitätsausführungsgesetzes im Geschäftsbereich des Ministeriums für Arbeit, Gesundheit und Soziales)
-- entfernt: nw-33514
+- VAPV 2.1: Fassung gültig ab 02.12.2026
+- DVOzÖbVIG NRW: Fassung gültig ab 02.12.2026
+- VLTG NRW: Fassung gültig ab 16.12.2026
+- LKRG NRW: Fassung gültig ab 16.12.2026
+- VAP1.2: Fassung gültig ab 02.12.2026
 
 Nicht abrufbar (6): nw-27028, nw-27789, nw-28965, nw-30850, nw-33132, nw-34234

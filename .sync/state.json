@@ -2572,7 +2572,7 @@
    "next_version_from": null
   },
   "nw-30329": {
-   "lastmod": "2026-09-01",
+   "lastmod": "2026-12-02",
    "next_version_from": null
   },
   "nw-30449": {
@@ -2852,7 +2852,7 @@
    "next_version_from": null
   },
   "nw-31119": {
-   "lastmod": "2024-01-09",
+   "lastmod": "2026-12-02",
    "next_version_from": null
   },
   "nw-31122": {
@@ -2936,7 +2936,7 @@
    "next_version_from": "2027-01-01"
   },
   "nw-31214": {
-   "lastmod": "2024-01-01",
+   "lastmod": "2026-12-16",
    "next_version_from": null
   },
   "nw-31234": {
@@ -3120,7 +3120,7 @@
    "next_version_from": null
   },
   "nw-31479": {
-   "lastmod": "2023-11-18",
+   "lastmod": "2026-12-16",
    "next_version_from": null
   },
   "nw-31512": {
@@ -3836,7 +3836,7 @@
    "next_version_from": null
   },
   "nw-33113": {
-   "lastmod": "2024-07-26",
+   "lastmod": "2026-12-02",
    "next_version_from": null
   },
   "nw-33128": {
@@ -4850,6 +4850,11 @@
   "nw-34696": {
    "lastmod": "2026-12-15",
    "next_version_from": null
+  },
+  "nw-34700": {
+   "lastmod": null,
+   "next_version_from": "2027-01-01",
+   "waiting": true
   }
  },
  "cache": {
@@ -4984,7 +4989,6 @@
   "https://recht.nrw.de/lrgv/gesetz/01012023-gesetz-zur-errichtung-eines-sondervermoegens-zur-bewaeltigung-der": "33672",
   "https://recht.nrw.de/lrgv/gesetz/01012023-hinterlegungsgesetz-nordrhein-westfalen-hintg-nrw": "30064",
   "https://recht.nrw.de/lrgv/gesetz/01012023-landesausfuehrungsgesetz-medizinisch-technische-gesundheitsfachberufe": "33367",
-  "https://recht.nrw.de/lrgv/gesetz/01012024-gesetz-des-landes-nordrhein-westfalen-ueber-das-versorgungswerk-der-mitglieder": "31214",
   "https://recht.nrw.de/lrgv/gesetz/01012024-gesetz-ueber-die-evaluation-der-kosten-zur-umsetzung-des": "32202",
   "https://recht.nrw.de/lrgv/gesetz/01012024-gesetz-zur-ausfuehrung-des-sozialgesetzbuches-vierzehntes-buch-soziale": "33969",
   "https://recht.nrw.de/lrgv/gesetz/01012024-gesetz-zur-eingliederung-der-versorgungsaemter-die-allgemeine-verwaltung-des": "29428",
@@ -5204,6 +5208,8 @@
   "https://recht.nrw.de/lrgv/gesetz/16122009-gesetz-ueber-die-anerkennung-der-verfolgten-und-geschaedigten-der": "27988",
   "https://recht.nrw.de/lrgv/gesetz/16122009-gesetz-ueber-die-gewaehrung-von-unfall-und-hinterbliebenenrenten-die-opfer-der": "27747",
   "https://recht.nrw.de/lrgv/gesetz/16122023-gesetz-zur-ausfuehrung-des-transplantationsgesetzes-ag-tpg": "27999",
+  "https://recht.nrw.de/lrgv/gesetz/16122026-landeskrebsregistergesetz-lkrg-nrw": "31479",
+  "https://recht.nrw.de/lrgv/gesetz/16122026-versorgungswerksgesetz-nrw-vltg-nrw": "31214",
   "https://recht.nrw.de/lrgv/gesetz/17032016-gesetz-ueber-die-regulierungskammer-nordrhein-westfalen-regkg-nrw": "31513",
   "https://recht.nrw.de/lrgv/gesetz/17042020-zustimmung-zum-dreiundzwanzigsten-rundfunkaenderungsstaatsvertrag": "32644",
   "https://recht.nrw.de/lrgv/gesetz/17052018-zustimmung-zum-einundzwanzigsten-rundfunkaenderungsstaatsvertrag": "32147",
@@ -5222,7 +5228,6 @@
   "https://recht.nrw.de/lrgv/gesetz/18072025-gesetz-zum-schutz-des-kindeswohls-und-zur-weiterentwicklung-und-verbesserung": "33490",
   "https://recht.nrw.de/lrgv/gesetz/18072025-gesetz-zur-anteiligen-entschuldung-von-kommunen-im-land-nordrhein-westfalen": "34416",
   "https://recht.nrw.de/lrgv/gesetz/18072025-gesetz-zur-uebermittlung-von-schuelerinnen-und-schuelerdaten-am-uebergang-von": "33910",
-  "https://recht.nrw.de/lrgv/gesetz/18112023-gesetz-ueber-die-klinische-und-epidemiologische-krebsregistrierung-im-land": "31479",
   "https://recht.nrw.de/lrgv/gesetz/18112023-gesetz-ueber-die-oeffentlich-bestellten-vermessungsingenieurinnen-und": "31027",
   "https://recht.nrw.de/lrgv/gesetz/18122014-ausfuehrungsgesetz-des-landes-nordrhein-westfalen-zum": "31197",
   "https://recht.nrw.de/lrgv/gesetz/19022022-gesetz-ueber-das-friedhofs-und-bestattungswesen-bestattungsgesetz-bestg-nrw": "28309",
@@ -5456,6 +5461,7 @@
   "https://recht.nrw.de/lrgv/rechtsverordnung/01012026-verordnung-ueber-kommunale-unternehmen-und-einrichtungen-als-anstalt": "28156",
   "https://recht.nrw.de/lrgv/rechtsverordnung/01012026-zustaendigkeitsverordnung-heilberufe-zustvo-hb": "29626",
   "https://recht.nrw.de/lrgv/rechtsverordnung/01012026-zustaendigkeitsverordnung-vergabekammern-nrw-vk-zustv-nrw": "31194",
+  "https://recht.nrw.de/lrgv/rechtsverordnung/01012027-verordnung-ueber-die-aufteilung-und-auszahlung-des-gemeindeanteils-0": "34700",
   "https://recht.nrw.de/lrgv/rechtsverordnung/01022022-fortbildungspruefungsregelung-fuer-die-durchfuehrung-von": "33435",
   "https://recht.nrw.de/lrgv/rechtsverordnung/01022022-verordnung-ueber-die-elektronische-fuehrung-und-einreichung-der": "32655",
   "https://recht.nrw.de/lrgv/rechtsverordnung/01022023-verordnung-ueber-die-festsetzung-des-laermschutzbereichs-fuer-den": "30724",
@@ -5556,7 +5562,6 @@
   "https://recht.nrw.de/lrgv/rechtsverordnung/01092018-verordnung-ueber-strassenverzeichnisse": "32220",
   "https://recht.nrw.de/lrgv/rechtsverordnung/01092026-ausbildungsverordnung-erstes-einstiegsamt-laufbahngruppe-2": "29682",
   "https://recht.nrw.de/lrgv/rechtsverordnung/01092026-ausbildungsverordnung-unfallkasse-21-vap-21-uk": "34630",
-  "https://recht.nrw.de/lrgv/rechtsverordnung/01092026-ausbildungsverordnung-zweites-einstiegsamt-der-laufbahngruppe-1-des": "30329",
   "https://recht.nrw.de/lrgv/rechtsverordnung/01092026-verordnung-ueber-die-ausbildung-und-pruefung-fuer-die-aemtergruppe": "30018",
   "https://recht.nrw.de/lrgv/rechtsverordnung/01092026-verordnung-zur-berufsbegleitenden-ausbildung-zum-erwerb-des-lehramts": "30729",
   "https://recht.nrw.de/lrgv/rechtsverordnung/01092026-verordnung-zur-umsetzung-der-richtlinie-200536eg-des-europaeischen": "29414",
@@ -5585,9 +5590,12 @@
   "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-ausbildungs-und-pruefungsverordnung-agrar-22-vap-22-agrd": "34139",
   "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-ausbildungs-und-pruefungsverordnung-umwelt-22-vap-u-22": "32228",
   "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-ausbildungs-und-pruefungsverordnung-umwelttechnischer-dienst-21-vap": "34650",
+  "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-ausbildungs-und-pruefungsverordnung-vermessung-lg-21-vapv-21": "33113",
   "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-ausbildungsordnung-verwaltungsdienst-12-apovd12": "31578",
   "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-ausbildungsordnung-werkdienst-apowd": "30845",
   "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-ausbildungsverordnung-vollzugs-und-verwaltungsdienst-21-avo-vvd-21": "34047",
+  "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-ausbildungsverordnung-zweites-einstiegsamt-der-laufbahngruppe-1-des": "30329",
+  "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-durchfuehrungsverordnung-zum-gesetz-ueber-die-oeffentlich-bestellten": "31119",
   "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-lwpg-belastungsausgleichsrechtsverordnung-lwpvo": "34682",
   "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-rechtspflegerausbildungsordnung-rpflao": "32257",
   "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-verordnung-ueber-ausbildung-und-pruefung-amtlicher": "29799",
@@ -5695,7 +5703,6 @@
   "https://recht.nrw.de/lrgv/rechtsverordnung/08112024-gewahrsamsvollzugsverordnung-gewvollzvo": "33020",
   "https://recht.nrw.de/lrgv/rechtsverordnung/08112024-verordnung-ueber-die-anerkennung-von-betrieben-fuer-die-kontrolle": "31186",
   "https://recht.nrw.de/lrgv/rechtsverordnung/08122020-verordnung-zur-regelung-von-zustaendigkeiten-und-zur-uebertragung": "30046",
-  "https://recht.nrw.de/lrgv/rechtsverordnung/09012024-durchfuehrungsverordnung-zum-gesetz-ueber-die-oeffentlich-bestellten": "31119",
   "https://recht.nrw.de/lrgv/rechtsverordnung/09022008-verordnung-zur-bestimmung-der-fuer-die-verfolgung-und-ahndung-von": "26684",
   "https://recht.nrw.de/lrgv/rechtsverordnung/09022024-gesetz-zur-zustimmung-zu-der-vereinbarung-ueber-die-kirchliche": "34010",
   "https://recht.nrw.de/lrgv/rechtsverordnung/09022024-verordnung-ueber-die-entschaedigung-gemaess-ss-30-absatz-8-des": "34009",
@@ -5962,7 +5969,6 @@
   "https://recht.nrw.de/lrgv/rechtsverordnung/26022025-verordnung-zur-uebertragung-von-aufgaben-ueber-die-vergabe-und": "34319",
   "https://recht.nrw.de/lrgv/rechtsverordnung/26042022-rechtsverordnung-zur-aufgabenuebertragung-auf-die-d-nrw-aoer-d-nrw": "33487",
   "https://recht.nrw.de/lrgv/rechtsverordnung/26042022-verordnung-zur-verleihung-der-rechte-einer-koerperschaft-des": "33488",
-  "https://recht.nrw.de/lrgv/rechtsverordnung/26072024-verordnung-ueber-die-ausbildung-und-pruefung-fuer-die-laufbahn-des": "33113",
   "https://recht.nrw.de/lrgv/rechtsverordnung/26082023-verordnung-zum-nachweis-der-zuverlaessigkeit-der-gesundheitlichen": "33855",
   "https://recht.nrw.de/lrgv/rechtsverordnung/26101961-verordnung-ueber-die-uebertragung-von-ermaechtigungen-der": "26513",
   "https://recht.nrw.de/lrgv/rechtsverordnung/26102023-verordnung-ueber-beamtenrechtliche-zustaendigkeiten-im": "33907",
