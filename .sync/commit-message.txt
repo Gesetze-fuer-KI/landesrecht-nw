@@ -1,9 +1,21 @@
-Nordrhein-Westfalen Stand 2026-12-16: 5 geändert, 0 neu, 0 entfernt
+Nordrhein-Westfalen Stand 2026-12-17: 16 geändert, 1 neu, 0 entfernt
 
-- VAPV 2.1: Fassung gültig ab 02.12.2026
-- DVOzÖbVIG NRW: Fassung gültig ab 02.12.2026
-- VLTG NRW: Fassung gültig ab 16.12.2026
-- LKRG NRW: Fassung gültig ab 16.12.2026
-- VAP1.2: Fassung gültig ab 02.12.2026
+- MÜBaupG NRW: Fassung gültig ab 15.12.2026
+- AZVOFeu: Fassung gültig ab 15.12.2026
+- SchulG: Fassung gültig ab 15.12.2026
+- WTG: Fassung gültig ab 15.12.2026
+- AG-SGB XII NRW: Fassung gültig ab 15.12.2026
+- COwiVO: Fassung gültig ab 15.12.2026
+- 28042: Fassung gültig ab 02.12.2026
+- PrüfVO NRW: Fassung gültig ab 02.12.2026
+- APOAHVollz: Fassung gültig ab 02.12.2026
+- APOaVollzD: Fassung gültig ab 02.12.2026
+- RettAPrVO NRW: Fassung gültig ab 02.12.2026
+- 28390: Fassung gültig ab 02.12.2026
+- VAP 2.1 StAV: Fassung gültig ab 02.12.2026
+- AbgG NRW: Fassung gültig ab 16.12.2026
+- StiftG NRW: Fassung gültig ab 16.12.2026
+- PSVO: Fassung gültig ab 16.12.2026
+- neu: BDaG NRW (Zweites Gesetz zur Entlastung von Bürgern und Wirtschaft in Nordrhein-Westfalen – Aussetzung von Berichts- und Dokumentationspflichten zu Lasten der Wirtschaft in Nordrhein-Westfalen)
 
 Nicht abrufbar (6): nw-27028, nw-27789, nw-28965, nw-30850, nw-33132, nw-34234
