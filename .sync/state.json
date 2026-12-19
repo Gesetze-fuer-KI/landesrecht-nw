@@ -4859,6 +4859,10 @@
    "lastmod": null,
    "next_version_from": "2027-01-01",
    "waiting": true
+  },
+  "nw-34704": {
+   "lastmod": "2026-12-19",
+   "next_version_from": null
   }
  },
  "cache": {
@@ -5890,6 +5894,7 @@
   "https://recht.nrw.de/lrgv/rechtsverordnung/19092025-bezahlkartenverordnung-nrw-bkv-nrw": "34244",
   "https://recht.nrw.de/lrgv/rechtsverordnung/19102019-verordnung-zur-uebertragung-richterlicher-aufgaben-der": "31200",
   "https://recht.nrw.de/lrgv/rechtsverordnung/19122015-verordnung-zur-verleihung-der-rechte-einer-koerperschaft-des": "31441",
+  "https://recht.nrw.de/lrgv/rechtsverordnung/19122026-hochschulzusammenarbeitsverordnung-hszavo": "34704",
   "https://recht.nrw.de/lrgv/rechtsverordnung/20052022-verordnung-ueber-den-landesbeirat-fuer-vertriebenen-fluechtlings-und": "30681",
   "https://recht.nrw.de/lrgv/rechtsverordnung/20052023-verordnung-zur-regelung-von-zustaendigkeiten-nach-dem-eu": "29340",
   "https://recht.nrw.de/lrgv/rechtsverordnung/20072013-verordnung-zur-durchfuehrung-des-forstvermehrungsgutgesetzes-im-land": "28382",
