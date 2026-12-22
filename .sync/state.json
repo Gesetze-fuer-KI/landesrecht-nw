@@ -4863,6 +4863,14 @@
   "nw-34704": {
    "lastmod": "2026-12-19",
    "next_version_from": null
+  },
+  "nw-34706": {
+   "lastmod": "2026-12-22",
+   "next_version_from": null
+  },
+  "nw-34707": {
+   "lastmod": "2026-12-22",
+   "next_version_from": null
   }
  },
  "cache": {
@@ -5941,6 +5949,8 @@
   "https://recht.nrw.de/lrgv/rechtsverordnung/22102026-repraesentative-tarifvertraege-verordnung-reptvvo": "33083",
   "https://recht.nrw.de/lrgv/rechtsverordnung/22102026-verordnung-zur-erprobung-digitaler-formen-der-aufgabenerledigung-der": "33518",
   "https://recht.nrw.de/lrgv/rechtsverordnung/22122009-verordnung-ueber-den-finanziellen-ausgleich-von-vorgriffsstunden": "28730",
+  "https://recht.nrw.de/lrgv/rechtsverordnung/22122026-foerderprogramm-kuehle-raeume-aufgabenuebertragungsverordnung-kuehle": "34707",
+  "https://recht.nrw.de/lrgv/rechtsverordnung/22122026-verordnung-zur-uebertragung-von-aufgaben-auf-die-nrwbank-als": "34706",
   "https://recht.nrw.de/lrgv/rechtsverordnung/23022008-verordnung-zur-bestimmung-der-fuer-die-erteilung-der": "29501",
   "https://recht.nrw.de/lrgv/rechtsverordnung/23042022-verordnung-ueber-das-wahlverfahren-zur-aufstellung-des-vorschlags": "33486",
   "https://recht.nrw.de/lrgv/rechtsverordnung/23042022-verordnung-ueber-die-durchfuehrung-von-ausgleichsmassnahmen-nach-dem": "32219",
