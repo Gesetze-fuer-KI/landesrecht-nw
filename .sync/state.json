@@ -2072,7 +2072,7 @@
    "next_version_from": null
   },
   "nw-29451": {
-   "lastmod": "2025-07-01",
+   "lastmod": "2026-12-24",
    "next_version_from": null
   },
   "nw-29452": {
@@ -4443,10 +4443,6 @@
    "lastmod": "2024-12-20",
    "next_version_from": null
   },
-  "nw-34227": {
-   "lastmod": "2024-12-21",
-   "next_version_from": null
-  },
   "nw-34228": {
    "lastmod": "2024-12-21",
    "next_version_from": null
@@ -5069,12 +5065,10 @@
   "https://recht.nrw.de/lrgv/gesetz/01072016-gesetz-zur-erprobung-von-zeitwertkonten": "31593",
   "https://recht.nrw.de/lrgv/gesetz/01072020-gesetz-ueber-das-portal-fuer-wirtschaftsbezogene-verwaltungsleistungen": "32706",
   "https://recht.nrw.de/lrgv/gesetz/01072020-gesetz-zur-betrauung-von-industrie-und-handelskammern-sowie-handwerkskammern": "32188",
-  "https://recht.nrw.de/lrgv/gesetz/01072021-gesetz-ueber-den-brandschutz-die-hilfeleistung-und-den-katastrophenschutz-bhkg": "31443",
   "https://recht.nrw.de/lrgv/gesetz/01072021-wohnraumstaerkungsgesetz-wohnstg": "33159",
   "https://recht.nrw.de/lrgv/gesetz/01072025-gesetz-ueber-die-berufsausuebung-der-gesundheitsfachberufe": "31211",
   "https://recht.nrw.de/lrgv/gesetz/01072025-gesetz-ueber-die-errichtung-des-landesamtes-fuer-gesundheit-und-arbeitsschutz": "34404",
   "https://recht.nrw.de/lrgv/gesetz/01072025-gesetz-ueber-hilfen-und-schutzmassnahmen-bei-psychischen-krankheiten-psychkg": "28004",
-  "https://recht.nrw.de/lrgv/gesetz/01072025-krankenhausgestaltungsgesetz-des-landes-nordrhein-westfalen-khgg-nrw": "29451",
   "https://recht.nrw.de/lrgv/gesetz/01072026-ausfuehrungsgesetz-nrw-gluecksspielstaatsvertrag-ag-gluestv-nrw": "30689",
   "https://recht.nrw.de/lrgv/gesetz/01072026-ausfuehrungsgesetz-zum-tiergesundheitsrecht-und-zum-recht-der-tierischen": "34591",
   "https://recht.nrw.de/lrgv/gesetz/01072026-gesetz-ueber-die-landwirtschaftskammer-nordrhein-westfalen": "33464",
@@ -5208,7 +5202,6 @@
   "https://recht.nrw.de/lrgv/gesetz/16012026-gesetz-zu-der-dritten-zusatzvereinbarung-zu-dem-vertrag-zwischen-dem-land": "34498",
   "https://recht.nrw.de/lrgv/gesetz/16012026-informationssicherheitsgesetz-nordrhein-westfalen-infosig-nrw": "34496",
   "https://recht.nrw.de/lrgv/gesetz/16012026-strafrechtsbezogenes-unterbringungsgesetz-nrw-strug-nrw": "33362",
-  "https://recht.nrw.de/lrgv/gesetz/16012026-verfassung-fuer-das-land-nordrhein-westfalen": "26486",
   "https://recht.nrw.de/lrgv/gesetz/16032024-gesetz-des-landes-nordrhein-westfalen-zur-umsetzung-der-foerderung-der": "34042",
   "https://recht.nrw.de/lrgv/gesetz/16032024-gesetz-zum-schutz-vor-luftverunreinigungen-geraeuschen-und-aehnlichen": "26785",
   "https://recht.nrw.de/lrgv/gesetz/16052006-gesetz-zum-dritten-staatsvertrag-zwischen-den-laendern-niedersachsen-und": "29138",
@@ -5265,7 +5258,6 @@
   "https://recht.nrw.de/lrgv/gesetz/20122024-gesetz-zur-einfuehrung-einer-kommunalen-waermeplanung-nordrhein-westfalen": "34220",
   "https://recht.nrw.de/lrgv/gesetz/21112007-gesetz-zur-eingliederung-der-versorgungsaemter-die-allgemeine-verwaltung-des": "29476",
   "https://recht.nrw.de/lrgv/gesetz/21122024-gesetz-ueber-die-zuweisung-und-aufnahme-auslaendischer-fluechtlinge": "28284",
-  "https://recht.nrw.de/lrgv/gesetz/21122024-gesetz-ueber-eine-barrierefreie-notrufnummer-112-nordrhein-westfalen-zur": "34227",
   "https://recht.nrw.de/lrgv/gesetz/21122024-gesetz-zur-unterstuetzung-der-kreise-bei-der-fluechtlingsbetreuung": "34228",
   "https://recht.nrw.de/lrgv/gesetz/21122024-statistikgesetz-nordrhein-westfalen-lstatg-nrw": "32447",
   "https://recht.nrw.de/lrgv/gesetz/22022025-gesetz-zur-regelung-des-belastungsausgleichs-zum-gesetz-zur-neuregelung-der": "32451",
@@ -5278,6 +5270,10 @@
   "https://recht.nrw.de/lrgv/gesetz/24102017-gesetz-zur-zustimmung-zum-staatsvertrag-ueber-die-organisation-eines": "32002",
   "https://recht.nrw.de/lrgv/gesetz/24122009-gesetz-ueber-die-errichtung-und-den-betrieb-einer-rohrleitungsanlage-zwischen": "28734",
   "https://recht.nrw.de/lrgv/gesetz/24122024-gesetz-ueber-die-errichtung-der-stiftung-opferschutz-nordrhein-westfalen": "33443",
+  "https://recht.nrw.de/lrgv/gesetz/24122026-gesetz-ueber-den-brandschutz-die-hilfeleistung-und-den-katastrophenschutz": "31443",
+  "https://recht.nrw.de/lrgv/gesetz/24122026-krankenhausgestaltungsgesetz-des-landes-nordrhein-westfalen": "29451",
+  "https://recht.nrw.de/lrgv/gesetz/24122026-landeswassergesetz-lwg": "26930",
+  "https://recht.nrw.de/lrgv/gesetz/24122026-verfassung-fuer-das-land-nordrhein-westfalen": "26486",
   "https://recht.nrw.de/lrgv/gesetz/25052018-fuenftes-gesetz-zur-aenderung-des-gesetzes-ueber-den-westdeutschen-rundfunk": "27668",
   "https://recht.nrw.de/lrgv/gesetz/26062004-gesetz-zu-dem-staatsvertrag-zum-lotteriewesen-deutschland": "28420",
   "https://recht.nrw.de/lrgv/gesetz/27022014-ausfuehrungsgesetz-zur-konkursordnung": "26470",
@@ -5330,7 +5326,6 @@
   "https://recht.nrw.de/lrgv/gesetz/30102026-klimaanpassungsgesetz-nordrhein-westfalen": "30102026-klimaanpassungsgesetz-nordrhein-westfalen",
   "https://recht.nrw.de/lrgv/gesetz/30102026-landesforstgesetz-lfog": "30102026-landesforstgesetz-lfog",
   "https://recht.nrw.de/lrgv/gesetz/30102026-landesnaturschutzgesetz-lnatschg-nrw": "30102026-landesnaturschutzgesetz-lnatschg-nrw",
-  "https://recht.nrw.de/lrgv/gesetz/30102026-landeswassergesetz-lwg": "26930",
   "https://recht.nrw.de/lrgv/gesetz/30102026-linksniederrheinisches-entwaesserungs-genossenschafts-gesetz-linegg": "30102026-linksniederrheinisches-entwaesserungs-genossenschafts-gesetz-linegg",
   "https://recht.nrw.de/lrgv/gesetz/30102026-lippeverbandsgesetz-lippevg": "30102026-lippeverbandsgesetz-lippevg",
   "https://recht.nrw.de/lrgv/gesetz/30102026-niersverbandsgesetz-niersvg": "26917",
