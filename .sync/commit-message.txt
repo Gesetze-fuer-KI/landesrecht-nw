@@ -1,6 +1,26 @@
-Nordrhein-Westfalen Stand 2026-12-29: 1 geändert, 0 neu, 1 entfernt
+Nordrhein-Westfalen Stand 2026-12-30: 16 geändert, 3 neu, 3 entfernt
 
-- KHGG NRW: Fassung gültig ab 24.12.2026
-- entfernt: nw-34227
+- StrUG NRW: Fassung gültig ab 24.12.2026
+- BHKG: Fassung gültig ab 24.12.2026
+- ÖGDG NRW: Fassung gültig ab 24.12.2026
+- LWG: Fassung gültig ab 24.12.2026
+- LJG-NRW: Fassung gültig ab 24.12.2026
+- 26486: Fassung gültig ab 24.12.2026
+- GemWaldG: Fassung gültig ab 24.12.2026
+- 26817: Fassung gültig ab 24.12.2026
+- VwVG NRW: Fassung gültig ab 24.12.2026
+- GO NRW: Fassung gültig ab 24.12.2026
+- 27058: Fassung gültig ab 24.12.2026
+- 29238: Fassung gültig ab 24.12.2026
+- BeratVO: Fassung gültig ab 24.12.2026
+- DVOPflanze: Fassung gültig ab 24.12.2026
+- JuZuVO: Fassung gültig ab 24.12.2026
+- NP-VO Eifel: Fassung gültig ab 24.12.2026
+- neu: PsychKG (Gesetz über Hilfen und Schutzmaßnahmen bei psychischen Erkrankungen)
+- neu: LNatSchG NRW (Gesetz zum Schutz der Natur in Nordrhein-Westfalen)
+- neu: LWaldG (Waldgesetz für das Land Nordrhein-Westfalen)
+- entfernt: nw-28004
+- entfernt: nw-30102026-landesforstgesetz-lfog
+- entfernt: nw-30102026-landesnaturschutzgesetz-lnatschg-nrw
 
-Nicht abrufbar (9): nw-26486, nw-26930, nw-27028, nw-27789, nw-28965, nw-30850, nw-31443, nw-33132, nw-34234
+Nicht abrufbar (6): nw-27028, nw-27789, nw-28965, nw-30850, nw-33132, nw-34234
