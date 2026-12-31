@@ -1096,7 +1096,7 @@
    "next_version_from": null
   },
   "nw-27520": {
-   "lastmod": "2022-04-30",
+   "lastmod": "2026-12-30",
    "next_version_from": null
   },
   "nw-27521": {
@@ -2455,10 +2455,6 @@
    "lastmod": "2025-01-01",
    "next_version_from": null
   },
-  "nw-30081": {
-   "lastmod": "2020-12-12",
-   "next_version_from": null
-  },
   "nw-30102026-abschiebungshaftvollzugsgesetz-nordrhein-westfalen-ahaftvollzg-nrw": {
    "lastmod": "2026-10-30",
    "next_version_from": null
@@ -2864,7 +2860,7 @@
    "next_version_from": null
   },
   "nw-31127": {
-   "lastmod": "2026-10-16",
+   "lastmod": "2026-12-30",
    "next_version_from": null
   },
   "nw-31128": {
@@ -4412,7 +4408,7 @@
    "next_version_from": null
   },
   "nw-34208": {
-   "lastmod": "2026-05-06",
+   "lastmod": "2026-12-30",
    "next_version_from": null
   },
   "nw-34209": {
@@ -4867,6 +4863,10 @@
   "nw-34717": {
    "lastmod": "2026-12-24",
    "next_version_from": "2027-01-01"
+  },
+  "nw-34719": {
+   "lastmod": "2026-12-30",
+   "next_version_from": null
   }
  },
  "cache": {
@@ -5204,7 +5204,6 @@
   "https://recht.nrw.de/lrgv/gesetz/16102014-ausfuehrungsgesetz-zum-waffengesetz-des-landes-nordrhein-westfalen": "30014",
   "https://recht.nrw.de/lrgv/gesetz/16102014-gesetz-zur-offenlegung-von-verguetungen-bei-unternehmen-der-rechtsform-einer": "30019",
   "https://recht.nrw.de/lrgv/gesetz/16102021-verordnung-ueber-den-lichtbildabruf-durch-sicherheitsbehoerden-des-landes": "33261",
-  "https://recht.nrw.de/lrgv/gesetz/16102026-studierendenwerksgesetz-stwg": "31127",
   "https://recht.nrw.de/lrgv/gesetz/16122006-gesetz-zur-ratifizierung-des-staatsvertrages-ueber-die-vergabe-von": "29231",
   "https://recht.nrw.de/lrgv/gesetz/16122009-gesetz-ueber-die-anerkennung-der-verfolgten-und-geschaedigten-der": "27988",
   "https://recht.nrw.de/lrgv/gesetz/16122009-gesetz-ueber-die-gewaehrung-von-unfall-und-hinterbliebenenrenten-die-opfer-der": "27747",
@@ -5314,7 +5313,6 @@
   "https://recht.nrw.de/lrgv/gesetz/30042005-gesetz-zur-regelung-der-dienstaufsicht-ueber-die-bezirksregierungen": "28094",
   "https://recht.nrw.de/lrgv/gesetz/30042005-gesetz-zur-regelung-vermoegensrechtlicher-folgen-der-verlagerung-von-aufgaben": "28096",
   "https://recht.nrw.de/lrgv/gesetz/30042011-gesetz-zur-verbesserung-der-qualitaet-lehre-und-studium-nordrhein": "30288",
-  "https://recht.nrw.de/lrgv/gesetz/30042022-gesetz-zu-dem-vertrag-zwischen-dem-land-nordrhein-westfalen-und-dem": "27520",
   "https://recht.nrw.de/lrgv/gesetz/30072026-notarverordnung-nrw-notvo-nrw": "31654",
   "https://recht.nrw.de/lrgv/gesetz/30092009-gesetz-zum-staatsvertrag-zwischen-den-laendern-hessen-und-nordrhein-westfalen": "29925",
   "https://recht.nrw.de/lrgv/gesetz/30092014-gesetz-zur-regelung-der-verleihung-und-des-entzugs-der-rechte-einer": "31128",
@@ -5340,6 +5338,8 @@
   "https://recht.nrw.de/lrgv/gesetz/30122023-gesetz-ueber-die-versorgung-der-wirtschaftsprueferinnen-wirtschaftspruefer-und": "26760",
   "https://recht.nrw.de/lrgv/gesetz/30122023-gesetz-zur-ausfuehrung-des-gesetzes-fuer-einen-besseren-schutz-hinweisgebender": "33968",
   "https://recht.nrw.de/lrgv/gesetz/30122025-gifttiergesetz-gifttierg-nrw": "32737",
+  "https://recht.nrw.de/lrgv/gesetz/30122026-gesetz-zu-dem-vertrag-zwischen-dem-land-nordrhein-westfalen-und-dem": "27520",
+  "https://recht.nrw.de/lrgv/gesetz/30122026-studierendenwerksgesetz-stwg": "31127",
   "https://recht.nrw.de/lrgv/gesetz/31072024-gesetz-ueber-die-transparenz-der-finanzierung-kommunaler-waehlergruppen": "33479",
   "https://recht.nrw.de/lrgv/gesetz/31122013-gesetz-ueber-die-anpassung-der-dienst-und-versorgungsbezuege-20092010-im-land": "29967",
   "https://recht.nrw.de/lrgv/gesetz/31122013-gesetz-zur-bereinigung-des-nordrhein-westfalen-geltenden-preussischen-rechts": "26533",
@@ -5679,7 +5679,6 @@
   "https://recht.nrw.de/lrgv/rechtsverordnung/06052026-autobahnpolizeizustaendigkeitsverordnung-autobahnpolzustvo": "34580",
   "https://recht.nrw.de/lrgv/rechtsverordnung/06052026-pflegeberufezustaendigkeitsverordnung-pflbzustvo": "32246",
   "https://recht.nrw.de/lrgv/rechtsverordnung/06052026-verordnung-zur-regelung-von-zustaendigkeiten-und-verfahren-auf-dem": "29740",
-  "https://recht.nrw.de/lrgv/rechtsverordnung/06052026-verordnung-zur-uebertragung-von-aufgaben-auf-die-nrwbank-als": "34208",
   "https://recht.nrw.de/lrgv/rechtsverordnung/06122014-verordnung-ueber-zustaendigkeiten-auf-dem-gebiet-der-sozialen": "27735",
   "https://recht.nrw.de/lrgv/rechtsverordnung/06122018-verordnung-ueber-zustaendigkeiten-auf-dem-gebiet-der-beschraenkung": "32288",
   "https://recht.nrw.de/lrgv/rechtsverordnung/06122024-verordnung-ueber-zustaendigkeiten-im-auslaenderwesen-zustavo": "32503",
@@ -5773,7 +5772,6 @@
   "https://recht.nrw.de/lrgv/rechtsverordnung/12112014-beflaggungsverordnung": "26530",
   "https://recht.nrw.de/lrgv/rechtsverordnung/12112022-verordnung-ueber-die-errichtung-von-personalvertretungen-fuer-die-im": "27387",
   "https://recht.nrw.de/lrgv/rechtsverordnung/12122012-verordnung-ueber-zustaendigkeiten-nach-dem-gesetz-zum-schutz-gegen": "30230",
-  "https://recht.nrw.de/lrgv/rechtsverordnung/12122020-verordnung-ueber-die-hegeplaene-hegeplanverordnung-hegeplanvo": "30081",
   "https://recht.nrw.de/lrgv/rechtsverordnung/13022021-verordnung-ueber-die-ausbildung-und-pruefung-fuer-die-laufbahn-der": "32654",
   "https://recht.nrw.de/lrgv/rechtsverordnung/13032019-verordnung-ueber-das-nationale-naturmonument-kluterthoehlensystem": "32368",
   "https://recht.nrw.de/lrgv/rechtsverordnung/13052017-verordnung-zur-umsetzung-von-artikel-4-und-5-der-richtlinie-91676ewg": "27926",
@@ -6070,6 +6068,8 @@
   "https://recht.nrw.de/lrgv/rechtsverordnung/30112024-verordnung-ueber-die-erhebung-und-uebermittlung-von-daten-zum": "32420",
   "https://recht.nrw.de/lrgv/rechtsverordnung/30122023-verordnung-ueber-zustaendigkeiten-fuer-die-festlegungen-von": "30842",
   "https://recht.nrw.de/lrgv/rechtsverordnung/30122025-gifttier-datenuebermittlungsverordnung-nrw-gifttier-duevo-nrw": "33128",
+  "https://recht.nrw.de/lrgv/rechtsverordnung/30122026-esa-bic-kofinanzierung-aufgabenuebertragungsverordnung-esabic-ko": "34719",
+  "https://recht.nrw.de/lrgv/rechtsverordnung/30122026-verordnung-zur-uebertragung-von-aufgaben-auf-die-nrwbank-als": "34208",
   "https://recht.nrw.de/lrgv/rechtsverordnung/31012025-verordnung-ueber-den-betrieb-von-forschungsinformationssystemen": "34295",
   "https://recht.nrw.de/lrgv/rechtsverordnung/31012025-verordnung-ueber-die-ermaechtigung-des-fuer-justiz-zustaendigen": "34294",
   "https://recht.nrw.de/lrgv/rechtsverordnung/31012025-verordnung-ueber-die-ermittlungspersonen-der-staatsanwaltschaft": "26613",
