@@ -3,6 +3,10 @@
  "pass_done": [],
  "pass_failed": [],
  "laws": {
+  "nw-01012027-zustaendigkeitsverordnung-vergabekammer-nordrhein-westfalen-zustvo": {
+   "lastmod": "2027-01-01",
+   "next_version_from": null
+  },
   "nw-01072022-verordnung-ueber-notwendige-stellplaetze-fuer-kraftfahrzeuge-und": {
    "lastmod": "2022-07-01",
    "next_version_from": null
@@ -553,7 +557,7 @@
   },
   "nw-27077": {
    "lastmod": "2026-05-22",
-   "next_version_from": "2027-01-01"
+   "next_version_from": null
   },
   "nw-27088": {
    "lastmod": "2008-07-16",
@@ -881,10 +885,6 @@
   },
   "nw-27350": {
    "lastmod": "2023-07-28",
-   "next_version_from": null
-  },
-  "nw-27351": {
-   "lastmod": "2012-06-19",
    "next_version_from": null
   },
   "nw-27356": {
@@ -1325,7 +1325,7 @@
   },
   "nw-27976": {
    "lastmod": "2026-04-01",
-   "next_version_from": "2027-01-01"
+   "next_version_from": null
   },
   "nw-27978": {
    "lastmod": "2022-02-19",
@@ -1414,10 +1414,6 @@
   "nw-28058": {
    "lastmod": "2026-12-24",
    "next_version_from": "2027-05-01"
-  },
-  "nw-28059": {
-   "lastmod": "2014-12-17",
-   "next_version_from": null
   },
   "nw-28065": {
    "lastmod": "2019-12-14",
@@ -1773,7 +1769,7 @@
   },
   "nw-28849": {
    "lastmod": "2026-12-24",
-   "next_version_from": "2027-01-01"
+   "next_version_from": null
   },
   "nw-28853": {
    "lastmod": "2023-06-14",
@@ -1909,10 +1905,6 @@
   },
   "nw-29170": {
    "lastmod": "2026-08-04",
-   "next_version_from": null
-  },
-  "nw-29171": {
-   "lastmod": "2020-01-01",
    "next_version_from": null
   },
   "nw-29175": {
@@ -2867,10 +2859,6 @@
    "lastmod": "2014-09-30",
    "next_version_from": null
   },
-  "nw-31146": {
-   "lastmod": "2026-12-15",
-   "next_version_from": null
-  },
   "nw-31156": {
    "lastmod": "2024-01-01",
    "next_version_from": null
@@ -2893,10 +2881,6 @@
   },
   "nw-31186": {
    "lastmod": "2024-11-08",
-   "next_version_from": null
-  },
-  "nw-31194": {
-   "lastmod": "2026-01-01",
    "next_version_from": null
   },
   "nw-31195": {
@@ -2925,7 +2909,7 @@
   },
   "nw-31213": {
    "lastmod": "2021-04-17",
-   "next_version_from": "2027-01-01"
+   "next_version_from": null
   },
   "nw-31214": {
    "lastmod": "2026-12-16",
@@ -3375,10 +3359,6 @@
    "lastmod": "2018-03-16",
    "next_version_from": null
   },
-  "nw-32132": {
-   "lastmod": "2018-03-30",
-   "next_version_from": null
-  },
   "nw-32146": {
    "lastmod": "2026-04-01",
    "next_version_from": "2027-03-01"
@@ -3531,35 +3511,7 @@
    "lastmod": "2026-06-12",
    "next_version_from": null
   },
-  "nw-32405": {
-   "lastmod": "2013-06-01",
-   "next_version_from": null
-  },
-  "nw-32408": {
-   "lastmod": "2026-04-01",
-   "next_version_from": "2027-03-01"
-  },
-  "nw-32409": {
-   "lastmod": "2013-06-01",
-   "next_version_from": null
-  },
-  "nw-32410": {
-   "lastmod": "2015-01-01",
-   "next_version_from": null
-  },
   "nw-32411": {
-   "lastmod": "2013-06-01",
-   "next_version_from": null
-  },
-  "nw-32412": {
-   "lastmod": "2013-06-01",
-   "next_version_from": null
-  },
-  "nw-32413": {
-   "lastmod": "2015-11-14",
-   "next_version_from": null
-  },
-  "nw-32414": {
    "lastmod": "2013-06-01",
    "next_version_from": null
   },
@@ -3567,15 +3519,7 @@
    "lastmod": "2013-06-01",
    "next_version_from": null
   },
-  "nw-32416": {
-   "lastmod": "2013-06-01",
-   "next_version_from": null
-  },
   "nw-32417": {
-   "lastmod": "2013-06-01",
-   "next_version_from": null
-  },
-  "nw-32418": {
    "lastmod": "2013-06-01",
    "next_version_from": null
   },
@@ -3693,10 +3637,6 @@
   },
   "nw-32655": {
    "lastmod": "2022-02-01",
-   "next_version_from": null
-  },
-  "nw-32666": {
-   "lastmod": "2020-01-01",
    "next_version_from": null
   },
   "nw-32679": {
@@ -3827,10 +3767,6 @@
    "lastmod": "2021-05-18",
    "next_version_from": null
   },
-  "nw-33113": {
-   "lastmod": "2026-12-02",
-   "next_version_from": null
-  },
   "nw-33128": {
    "lastmod": "2025-12-30",
    "next_version_from": null
@@ -3845,10 +3781,6 @@
   },
   "nw-33141": {
    "lastmod": "2021-06-22",
-   "next_version_from": null
-  },
-  "nw-33159": {
-   "lastmod": "2021-07-01",
    "next_version_from": null
   },
   "nw-33173": {
@@ -4003,10 +3935,6 @@
    "lastmod": "2022-03-15",
    "next_version_from": null
   },
-  "nw-33449": {
-   "lastmod": "2025-12-18",
-   "next_version_from": null
-  },
   "nw-33459": {
    "lastmod": "2022-04-01",
    "next_version_from": null
@@ -4147,10 +4075,6 @@
    "lastmod": "2025-07-01",
    "next_version_from": null
   },
-  "nw-33671": {
-   "lastmod": "2023-01-07",
-   "next_version_from": null
-  },
   "nw-33672": {
    "lastmod": "2023-01-01",
    "next_version_from": null
@@ -4247,10 +4171,6 @@
    "lastmod": "2025-07-18",
    "next_version_from": null
   },
-  "nw-33919": {
-   "lastmod": "2023-11-10",
-   "next_version_from": null
-  },
   "nw-33926": {
    "lastmod": "2025-12-11",
    "next_version_from": null
@@ -4261,10 +4181,6 @@
   },
   "nw-33948": {
    "lastmod": "2026-05-30",
-   "next_version_from": null
-  },
-  "nw-33949": {
-   "lastmod": "2024-01-01",
    "next_version_from": null
   },
   "nw-33951": {
@@ -4429,7 +4345,7 @@
   },
   "nw-34222": {
    "lastmod": "2026-01-01",
-   "next_version_from": "2027-01-01"
+   "next_version_from": null
   },
   "nw-34226": {
    "lastmod": "2024-12-20",
@@ -4453,7 +4369,7 @@
   },
   "nw-34242": {
    "lastmod": "2026-12-24",
-   "next_version_from": "2027-01-01"
+   "next_version_from": "2027-02-15"
   },
   "nw-34243": {
    "lastmod": "2025-12-09",
@@ -4691,14 +4607,6 @@
    "lastmod": "2026-07-14",
    "next_version_from": null
   },
-  "nw-34509": {
-   "lastmod": "2026-01-01",
-   "next_version_from": null
-  },
-  "nw-34511": {
-   "lastmod": "2025-01-01",
-   "next_version_from": null
-  },
   "nw-34516": {
    "lastmod": "2026-01-01",
    "next_version_from": null
@@ -4725,10 +4633,6 @@
   },
   "nw-34549": {
    "lastmod": "2026-07-01",
-   "next_version_from": null
-  },
-  "nw-34551": {
-   "lastmod": "2026-08-01",
    "next_version_from": null
   },
   "nw-34556": {
@@ -4763,10 +4667,6 @@
    "lastmod": "2026-07-30",
    "next_version_from": null
   },
-  "nw-34620": {
-   "lastmod": "2026-08-01",
-   "next_version_from": null
-  },
   "nw-34621": {
    "lastmod": "2026-07-01",
    "next_version_from": null
@@ -4791,12 +4691,24 @@
    "lastmod": "2026-09-08",
    "next_version_from": null
   },
+  "nw-34642": {
+   "lastmod": "2027-01-01",
+   "next_version_from": null
+  },
   "nw-34650": {
    "lastmod": "2026-12-02",
    "next_version_from": null
   },
   "nw-34659": {
    "lastmod": "2026-10-30",
+   "next_version_from": null
+  },
+  "nw-34660": {
+   "lastmod": "2027-01-01",
+   "next_version_from": null
+  },
+  "nw-34674": {
+   "lastmod": "2027-01-01",
    "next_version_from": null
   },
   "nw-34675": {
@@ -4833,20 +4745,31 @@
   },
   "nw-34694": {
    "lastmod": "2026-12-15",
-   "next_version_from": "2027-01-01"
+   "next_version_from": null
   },
   "nw-34695": {
    "lastmod": "2026-12-15",
-   "next_version_from": "2027-01-01"
+   "next_version_from": null
   },
   "nw-34696": {
    "lastmod": "2026-12-15",
    "next_version_from": null
   },
+  "nw-34697": {
+   "lastmod": "2027-01-01",
+   "next_version_from": null
+  },
+  "nw-34698": {
+   "lastmod": "2027-01-01",
+   "next_version_from": null
+  },
+  "nw-34699": {
+   "lastmod": "2027-01-01",
+   "next_version_from": null
+  },
   "nw-34700": {
-   "lastmod": null,
-   "next_version_from": "2027-01-01",
-   "waiting": true
+   "lastmod": "2027-01-01",
+   "next_version_from": null
   },
   "nw-34704": {
    "lastmod": "2026-12-19",
@@ -4860,12 +4783,52 @@
    "lastmod": "2026-12-22",
    "next_version_from": null
   },
+  "nw-34710": {
+   "lastmod": "2027-01-01",
+   "next_version_from": null
+  },
+  "nw-34711": {
+   "lastmod": "2027-01-01",
+   "next_version_from": null
+  },
+  "nw-34712": {
+   "lastmod": "2027-01-01",
+   "next_version_from": "2027-03-01"
+  },
+  "nw-34713": {
+   "lastmod": "2027-01-01",
+   "next_version_from": null
+  },
+  "nw-34715": {
+   "lastmod": "2027-01-01",
+   "next_version_from": null
+  },
   "nw-34717": {
    "lastmod": "2026-12-24",
-   "next_version_from": "2027-01-01"
+   "next_version_from": null
+  },
+  "nw-34718": {
+   "lastmod": "2027-01-01",
+   "next_version_from": null
   },
   "nw-34719": {
    "lastmod": "2026-12-30",
+   "next_version_from": null
+  },
+  "nw-34720": {
+   "lastmod": "2027-01-01",
+   "next_version_from": null
+  },
+  "nw-34721": {
+   "lastmod": "2027-01-01",
+   "next_version_from": null
+  },
+  "nw-34722": {
+   "lastmod": "2027-01-01",
+   "next_version_from": null
+  },
+  "nw-34723": {
+   "lastmod": "2027-01-01",
    "next_version_from": null
   }
  },
@@ -4988,7 +4951,6 @@
   "https://recht.nrw.de/lrgv/gesetz/01012018-gesetz-zur-ueberleitung-der-vorhandenen-konrektorinnen-und-konrektoren-von": "32091",
   "https://recht.nrw.de/lrgv/gesetz/01012019-gesetz-ueber-die-zustaendigkeit-fuer-die-festsetzung-und-erhebung-der": "26721",
   "https://recht.nrw.de/lrgv/gesetz/01012019-gesetz-zur-ausfuehrung-des-unterhaltsvorschussgesetzes": "32326",
-  "https://recht.nrw.de/lrgv/gesetz/01012020-gesetz-zur-durchfuehrung-des-altenpflegegesetzes-und-zur-ausbildung-der": "29171",
   "https://recht.nrw.de/lrgv/gesetz/01012020-landesausfuehrungsgesetz-pflegeberufe-lagpflb": "32325",
   "https://recht.nrw.de/lrgv/gesetz/01012021-gesetz-ueber-die-ausbildungsverguetung-fuer-auszubildende-der-einjaehrigen": "32821",
   "https://recht.nrw.de/lrgv/gesetz/01012021-massregelvollzugsgesetz-mrvg": "27789",
@@ -5010,18 +4972,23 @@
   "https://recht.nrw.de/lrgv/gesetz/01012025-gesetz-ueber-die-zulassung-oeffentlicher-spielbanken-im-land-nordrhein": "32679",
   "https://recht.nrw.de/lrgv/gesetz/01012025-gesetz-zur-errichtung-eines-fonds-fuer-die-beteiligung-des-landes-nordrhein": "29825",
   "https://recht.nrw.de/lrgv/gesetz/01012025-gesetz-zur-errichtung-eines-fonds-fuer-eine-inanspruchnahme-des-landes": "29722",
-  "https://recht.nrw.de/lrgv/gesetz/01012025-haushaltsgesetz-2026-hhg-2026": "34511",
   "https://recht.nrw.de/lrgv/gesetz/01012025-landesministergesetz-bekanntmachung-der-neufassung": "27784",
   "https://recht.nrw.de/lrgv/gesetz/01012025-verwaltungsverfahrensgesetz-fuer-das-land-nordrhein-westfalen": "27995",
   "https://recht.nrw.de/lrgv/gesetz/01012025-verwaltungszustellungsgesetz-fuer-das-land-nordrhein-westfalen": "29112",
   "https://recht.nrw.de/lrgv/gesetz/01012026-baukammerngesetz-baukag-nrw": "33366",
-  "https://recht.nrw.de/lrgv/gesetz/01012026-gemeindefinanzierungsgesetz-2026-gfg-2026": "34509",
   "https://recht.nrw.de/lrgv/gesetz/01012026-gesetz-ueber-den-landesverband-lippe": "27225",
   "https://recht.nrw.de/lrgv/gesetz/01012026-gesetz-zur-foerderung-kommunaler-aufwendungen-fuer-die-schulische-inklusion": "31094",
   "https://recht.nrw.de/lrgv/gesetz/01012026-landesreisekostengesetz-lrkg": "33363",
   "https://recht.nrw.de/lrgv/gesetz/01012026-landesumzugskostengesetz-lukg": "34501",
   "https://recht.nrw.de/lrgv/gesetz/01012026-pensionsfondsgesetz-nordrhein-westfalen-pfog": "31478",
   "https://recht.nrw.de/lrgv/gesetz/01012026-teilhabe-und-integrationsgesetz-tintg": "33315",
+  "https://recht.nrw.de/lrgv/gesetz/01012027-faires-wohnen-gesetz-nordrhein-westfalen-fwog-nrw": "34720",
+  "https://recht.nrw.de/lrgv/gesetz/01012027-gemeindefinanzierungsgesetz-2027-gfg-2027": "34721",
+  "https://recht.nrw.de/lrgv/gesetz/01012027-gesetz-zur-ausfuehrung-des-gewalthilfegesetzes": "34718",
+  "https://recht.nrw.de/lrgv/gesetz/01012027-haushaltsgesetz-2027-hhg-2027": "34722",
+  "https://recht.nrw.de/lrgv/gesetz/01012027-landesaltersgeldgesetz-laltgg-nrw": "34697",
+  "https://recht.nrw.de/lrgv/gesetz/01012027-tarifentgeltsicherungsgesetz-tesg": "34660",
+  "https://recht.nrw.de/lrgv/gesetz/01012027-wohn-und-teilhabegesetz": "34723",
   "https://recht.nrw.de/lrgv/gesetz/01022020-gesetz-fuer-die-uebergangsphase-nach-dem-austritt-des-vereinigten-koenigreichs": "32596",
   "https://recht.nrw.de/lrgv/gesetz/01032006-gesetz-ueber-die-deutsche-hochschule-der-polizei-polizeihochschulgesetz-dhpolg": "28899",
   "https://recht.nrw.de/lrgv/gesetz/01032022-landesgesetz-ueber-den-beruf-der-hebammen-landeshebammengesetz-lhebg-nrw": "28185",
@@ -5060,7 +5027,6 @@
   "https://recht.nrw.de/lrgv/gesetz/01072016-gesetz-zur-erprobung-von-zeitwertkonten": "31593",
   "https://recht.nrw.de/lrgv/gesetz/01072020-gesetz-ueber-das-portal-fuer-wirtschaftsbezogene-verwaltungsleistungen": "32706",
   "https://recht.nrw.de/lrgv/gesetz/01072020-gesetz-zur-betrauung-von-industrie-und-handelskammern-sowie-handwerkskammern": "32188",
-  "https://recht.nrw.de/lrgv/gesetz/01072021-wohnraumstaerkungsgesetz-wohnstg": "33159",
   "https://recht.nrw.de/lrgv/gesetz/01072025-gesetz-ueber-die-berufsausuebung-der-gesundheitsfachberufe": "31211",
   "https://recht.nrw.de/lrgv/gesetz/01072025-gesetz-ueber-die-errichtung-des-landesamtes-fuer-gesundheit-und-arbeitsschutz": "34404",
   "https://recht.nrw.de/lrgv/gesetz/01072026-ausfuehrungsgesetz-nrw-gluecksspielstaatsvertrag-ag-gluestv-nrw": "30689",
@@ -5079,8 +5045,6 @@
   "https://recht.nrw.de/lrgv/gesetz/01082007-gesetz-ueber-das-vorschaltverfahren-bei-antraegen-auf-gerichtliche": "26563",
   "https://recht.nrw.de/lrgv/gesetz/01082026-erstes-gesetz-zur-ausfuehrung-des-kinder-und-jugendhilfegesetzes-ag-kjhg": "27468",
   "https://recht.nrw.de/lrgv/gesetz/01082026-gesetz-zur-fruehen-bildung-und-foerderung-von-kindern-kinderbildungsgesetz": "32564",
-  "https://recht.nrw.de/lrgv/gesetz/01082026-gesetz-zur-ueberleitung-der-gesamtschulrektorinnen-gesamtschulrektoren-als": "34620",
-  "https://recht.nrw.de/lrgv/gesetz/01082026-gesetz-zur-ueberleitung-von-lehrkraeften-aemter-der-besoldungsgruppe-13": "34551",
   "https://recht.nrw.de/lrgv/gesetz/01082026-landesbeamtenversorgungsgesetz-lbeamtvg-nrw": "31590",
   "https://recht.nrw.de/lrgv/gesetz/01092018-gesetz-des-landes-nordrhein-westfalen-zur-gleichstellung-von-menschen-mit": "28358",
   "https://recht.nrw.de/lrgv/gesetz/01092026-denkmalschutzgesetz-dschg-nrw": "33502",
@@ -5190,7 +5154,6 @@
   "https://recht.nrw.de/lrgv/gesetz/15122026-landesbesoldungsgesetz-lbesg-nrw": "31589",
   "https://recht.nrw.de/lrgv/gesetz/15122026-schriftformaufhebungsgesetz-nrw-sag-nrw": "34695",
   "https://recht.nrw.de/lrgv/gesetz/15122026-schulgesetz-nrw-schulg": "28930",
-  "https://recht.nrw.de/lrgv/gesetz/15122026-wohn-und-teilhabegesetz": "31146",
   "https://recht.nrw.de/lrgv/gesetz/16012026-gesetz-zu-der-dritten-zusatzvereinbarung-zu-dem-vertrag-zwischen-dem-land": "34498",
   "https://recht.nrw.de/lrgv/gesetz/16012026-informationssicherheitsgesetz-nordrhein-westfalen-infosig-nrw": "34496",
   "https://recht.nrw.de/lrgv/gesetz/16032024-gesetz-des-landes-nordrhein-westfalen-zur-umsetzung-der-foerderung-der": "34042",
@@ -5307,7 +5270,6 @@
   "https://recht.nrw.de/lrgv/gesetz/29122021-gesetz-zur-foerderung-und-nutzung-von-wohnraum-fuer-das-land-nordrhein": "29998",
   "https://recht.nrw.de/lrgv/gesetz/29122021-nachbarrechtsgesetz-nachbg-nrw": "26658",
   "https://recht.nrw.de/lrgv/gesetz/30032018-gesetz-ueber-die-industrie-und-handelskammern-im-lande-nordrhein-westfalen": "26752",
-  "https://recht.nrw.de/lrgv/gesetz/30032018-gesetz-ueber-die-sicherung-von-tariftreue-und-mindestlohn-bei-der-vergabe": "32132",
   "https://recht.nrw.de/lrgv/gesetz/30032018-gesetz-zur-regelung-der-ladenoeffnungszeiten-ladenoeffnungsgesetz-loeg-nrw": "29216",
   "https://recht.nrw.de/lrgv/gesetz/30042005-gesetz-zur-gestellung-von-im-eigentum-oder-besitz-des-landes-stehenden": "27942",
   "https://recht.nrw.de/lrgv/gesetz/30042005-gesetz-zur-regelung-der-dienstaufsicht-ueber-die-bezirksregierungen": "28094",
@@ -5397,7 +5359,6 @@
   "https://recht.nrw.de/lrgv/rechtsverordnung/01012013-verordnung-zur-bestimmung-des-zentralen-vollstreckungsgerichts": "30688",
   "https://recht.nrw.de/lrgv/rechtsverordnung/01012015-verordnung-des-landes-nordrhein-westfalen-ueber-die": "31205",
   "https://recht.nrw.de/lrgv/rechtsverordnung/01012015-verordnung-ueber-die-industrie-und-handelskammern-im-lande-nordrhein": "31264",
-  "https://recht.nrw.de/lrgv/rechtsverordnung/01012015-verordnung-ueber-die-verguetung-fuer-beamte-im-vollstreckungsdienst": "32410",
   "https://recht.nrw.de/lrgv/rechtsverordnung/01012015-verordnung-zur-uebertragung-von-zustaendigkeiten-auf-dem-gebiet-der": "27281",
   "https://recht.nrw.de/lrgv/rechtsverordnung/01012016-ausfuehrungsverordnung-zur-verordnung-ueber-die-zustaendigkeit-und": "29790",
   "https://recht.nrw.de/lrgv/rechtsverordnung/01012016-verordnung-ueber-die-berufung-der-ehrenamtlichen-richterinnen-und": "28326",
@@ -5413,7 +5374,6 @@
   "https://recht.nrw.de/lrgv/rechtsverordnung/01012019-verordnung-zur-durchfuehrung-des-gesetzes-ueber-die-zustaendigkeit": "26723",
   "https://recht.nrw.de/lrgv/rechtsverordnung/01012019-verordnung-zur-durchfuehrung-des-unterhaltsvorschussgesetzes-uvg": "32310",
   "https://recht.nrw.de/lrgv/rechtsverordnung/01012020-verordnung-zur-durchfuehrung-des-pflegeberufegesetzes-nordrhein": "32504",
-  "https://recht.nrw.de/lrgv/rechtsverordnung/01012020-verordnung-zur-ueberleitung-vorhandener-kommunaler-wahlbeamtinnen": "32666",
   "https://recht.nrw.de/lrgv/rechtsverordnung/01012020-verordnung-zur-uebertragung-von-befugnissen-nach-den-ssss-58-und-59": "32566",
   "https://recht.nrw.de/lrgv/rechtsverordnung/01012021-ausbildungs-und-pruefungsverordnung-fuer-den-beruf-der": "32921",
   "https://recht.nrw.de/lrgv/rechtsverordnung/01012021-verordnung-ueber-die-aufwandsentschaedigung-die-reisekostenpauschale": "31262",
@@ -5433,7 +5393,6 @@
   "https://recht.nrw.de/lrgv/rechtsverordnung/01012024-verordnung-ueber-die-aufteilung-und-auszahlung-des-gemeindeanteils": "33951",
   "https://recht.nrw.de/lrgv/rechtsverordnung/01012024-verordnung-ueber-die-aufteilung-und-auszahlung-des-gemeindeanteils-0": "34103",
   "https://recht.nrw.de/lrgv/rechtsverordnung/01012024-verordnung-ueber-die-oertliche-zustaendigkeit-fuer-die-durchfuehrung": "34060",
-  "https://recht.nrw.de/lrgv/rechtsverordnung/01012024-verordnung-zur-anpassung-der-verwaltungskostenpauschale-nach-ss-7": "33949",
   "https://recht.nrw.de/lrgv/rechtsverordnung/01012024-verordnung-zur-ausfuehrung-des-alten-und-pflegegesetzes-nordrhein": "31156",
   "https://recht.nrw.de/lrgv/rechtsverordnung/01012024-verordnung-zur-erstattung-von-beitragsausfaellen-fuer-kommunale": "34113",
   "https://recht.nrw.de/lrgv/rechtsverordnung/01012024-verordnung-zur-regelung-von-zustaendigkeiten-nach-dem": "27027",
@@ -5472,8 +5431,17 @@
   "https://recht.nrw.de/lrgv/rechtsverordnung/01012026-verordnung-ueber-die-zustaendigkeiten-im-humanarzneimittel": "33422",
   "https://recht.nrw.de/lrgv/rechtsverordnung/01012026-verordnung-ueber-kommunale-unternehmen-und-einrichtungen-als-anstalt": "28156",
   "https://recht.nrw.de/lrgv/rechtsverordnung/01012026-zustaendigkeitsverordnung-heilberufe-zustvo-hb": "29626",
-  "https://recht.nrw.de/lrgv/rechtsverordnung/01012026-zustaendigkeitsverordnung-vergabekammern-nrw-vk-zustv-nrw": "31194",
+  "https://recht.nrw.de/lrgv/rechtsverordnung/01012027-berichts-und-dokumentationspflichtenfortgeltungsverordnung-bdfortvo": "34711",
+  "https://recht.nrw.de/lrgv/rechtsverordnung/01012027-erschwerniszulagenverordnung-ezulvo": "34698",
+  "https://recht.nrw.de/lrgv/rechtsverordnung/01012027-klimaanpassungskonzeptverordnung-klankvo": "34674",
+  "https://recht.nrw.de/lrgv/rechtsverordnung/01012027-lehrzulagenverordnung-lehrzulvo": "34715",
+  "https://recht.nrw.de/lrgv/rechtsverordnung/01012027-mehrarbeitsverguetungsverordnung-mvergvo": "34712",
+  "https://recht.nrw.de/lrgv/rechtsverordnung/01012027-schriftformfortgeltungsverordnung-sfortvo": "34710",
+  "https://recht.nrw.de/lrgv/rechtsverordnung/01012027-verordnung-ueber-die-aufteilung-und-auszahlung-des-gemeindeanteils": "34699",
   "https://recht.nrw.de/lrgv/rechtsverordnung/01012027-verordnung-ueber-die-aufteilung-und-auszahlung-des-gemeindeanteils-0": "34700",
+  "https://recht.nrw.de/lrgv/rechtsverordnung/01012027-verordnung-ueber-die-pauschale-krankenhausfoerderung": "34642",
+  "https://recht.nrw.de/lrgv/rechtsverordnung/01012027-vollstreckungsverguetungsverordnung-vollstrvergvo": "34713",
+  "https://recht.nrw.de/lrgv/rechtsverordnung/01012027-zustaendigkeitsverordnung-vergabekammer-nordrhein-westfalen-zustvo": "01012027-zustaendigkeitsverordnung-vergabekammer-nordrhein-westfalen-zustvo",
   "https://recht.nrw.de/lrgv/rechtsverordnung/01022022-fortbildungspruefungsregelung-fuer-die-durchfuehrung-von": "33435",
   "https://recht.nrw.de/lrgv/rechtsverordnung/01022022-verordnung-ueber-die-elektronische-fuehrung-und-einreichung-der": "32655",
   "https://recht.nrw.de/lrgv/rechtsverordnung/01022023-verordnung-ueber-die-festsetzung-des-laermschutzbereichs-fuer-den": "30724",
@@ -5494,7 +5462,6 @@
   "https://recht.nrw.de/lrgv/rechtsverordnung/01042026-ausbildungsordnung-justizdienst-12-im-oeffentlich-rechtlichen": "32146",
   "https://recht.nrw.de/lrgv/rechtsverordnung/01042026-verordnung-ueber-die-fuehrung-von-akademischen-graden-und-von": "29528",
   "https://recht.nrw.de/lrgv/rechtsverordnung/01042026-verordnung-ueber-die-gewaehrung-einer-monatlichen-unterhaltsbeihilfe": "31160",
-  "https://recht.nrw.de/lrgv/rechtsverordnung/01042026-verordnung-ueber-die-gewaehrung-von-erschwerniszulagen": "32408",
   "https://recht.nrw.de/lrgv/rechtsverordnung/01042026-zustaendigkeitsverordnung-agrar-zustvoagrar": "32359",
   "https://recht.nrw.de/lrgv/rechtsverordnung/01052012-verordnung-ueber-beamtenrechtliche-und-disziplinarrechtliche": "30563",
   "https://recht.nrw.de/lrgv/rechtsverordnung/01052022-verordnung-ueber-die-ausbildung-und-pruefung-fuer-die-laufbahn-des": "31422",
@@ -5506,13 +5473,7 @@
   "https://recht.nrw.de/lrgv/rechtsverordnung/01052025-verordnung-ueber-die-rangstelle-von-erbbaurechten": "34375",
   "https://recht.nrw.de/lrgv/rechtsverordnung/01062013-verordnung-ueber-die-gewaehrung-einer-stellenzulage-fuer-beamte": "32417",
   "https://recht.nrw.de/lrgv/rechtsverordnung/01062013-verordnung-ueber-die-gewaehrung-einer-unterrichtsverguetung-fuer": "32411",
-  "https://recht.nrw.de/lrgv/rechtsverordnung/01062013-verordnung-ueber-die-gewaehrung-von-mehrarbeitsverguetung-fuer": "32409",
-  "https://recht.nrw.de/lrgv/rechtsverordnung/01062013-verordnung-ueber-die-zuordnung-der-aemter-der-hauptamtlichen-0": "32414",
   "https://recht.nrw.de/lrgv/rechtsverordnung/01062013-verordnung-ueber-die-zuordnung-der-aemter-der-leiter-kommunaler": "32415",
-  "https://recht.nrw.de/lrgv/rechtsverordnung/01062013-verordnung-zu-ss-26-abs-4-nr-4-des-bundesbesoldungsgesetzes": "32416",
-  "https://recht.nrw.de/lrgv/rechtsverordnung/01062013-verordnung-zur-regelung-einer-uebergangszahlung-beamte": "32412",
-  "https://recht.nrw.de/lrgv/rechtsverordnung/01062013-verordnung-zur-ueberleitung-die-im-zweiten-gesetz-zur": "32418",
-  "https://recht.nrw.de/lrgv/rechtsverordnung/01062013-zweite-verordnung-ueber-besoldungsrechtliche-uebergangsregelungen": "32405",
   "https://recht.nrw.de/lrgv/rechtsverordnung/01062018-verordnung-ueber-feldes-und-foerderabgabe-ffvo": "32163",
   "https://recht.nrw.de/lrgv/rechtsverordnung/01062019-verordnung-ueber-bauordnungsrechtliche-regelungen-fuer-bauprodukte": "29992",
   "https://recht.nrw.de/lrgv/rechtsverordnung/01062019-verordnung-ueber-die-feststellungspruefung-zur-aufnahme-eines": "30037",
@@ -5600,7 +5561,6 @@
   "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-ausbildungs-und-pruefungsverordnung-fuer-rettungssanitaeterinnen-und": "33493",
   "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-ausbildungs-und-pruefungsverordnung-umwelt-22-vap-u-22": "32228",
   "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-ausbildungs-und-pruefungsverordnung-umwelttechnischer-dienst-21-vap": "34650",
-  "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-ausbildungs-und-pruefungsverordnung-vermessung-lg-21-vapv-21": "33113",
   "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-ausbildungsordnung-allgemeiner-vollzugsdienst-apoavollzd": "30844",
   "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-ausbildungsordnung-verwaltungsdienst-12-apovd12": "31578",
   "https://recht.nrw.de/lrgv/rechtsverordnung/02122026-ausbildungsordnung-werkdienst-apowd": "30845",
@@ -5684,7 +5644,6 @@
   "https://recht.nrw.de/lrgv/rechtsverordnung/06122024-verordnung-ueber-zustaendigkeiten-im-auslaenderwesen-zustavo": "32503",
   "https://recht.nrw.de/lrgv/rechtsverordnung/06122024-verordnung-zu-den-grundsaetzen-ueber-die-qualifikation-und-den": "34197",
   "https://recht.nrw.de/lrgv/rechtsverordnung/07012023-verordnung-ueber-die-zustaendigkeit-zur-gewaehrung-eines": "33570",
-  "https://recht.nrw.de/lrgv/rechtsverordnung/07012023-verordnung-zur-bestimmung-von-gebieten-im-land-nordrhein-westfalen": "33671",
   "https://recht.nrw.de/lrgv/rechtsverordnung/07012025-verordnung-zur-errichtung-integrierter-untersuchungsanstalten-fuer": "29452",
   "https://recht.nrw.de/lrgv/rechtsverordnung/07012025-verordnung-zur-uebertragung-der-durchfuehrung-des-programms": "34245",
   "https://recht.nrw.de/lrgv/rechtsverordnung/07022025-verordnung-zur-uebertragung-der-durchfuehrung-des-programms-moderne": "34300",
@@ -5743,7 +5702,6 @@
   "https://recht.nrw.de/lrgv/rechtsverordnung/09122025-zustaendigkeitsverordnung-tierschutz-nordrhein-westfalen-zustvo": "31252",
   "https://recht.nrw.de/lrgv/rechtsverordnung/09122025-zustaendigkeitsverordnung-verbraucherschutz-nordrhein-westfalen": "31275",
   "https://recht.nrw.de/lrgv/rechtsverordnung/10062023-verordnung-zur-uebertragung-beamten-versicherungs-und": "30158",
-  "https://recht.nrw.de/lrgv/rechtsverordnung/10112023-verordnung-ueber-den-finanziellen-ausgleich-nach-ss-8-zensusgesetz": "33919",
   "https://recht.nrw.de/lrgv/rechtsverordnung/11022023-verordnung-zur-uebertragung-von-befugnissen-nach-den-ssss-57-bis-59": "33700",
   "https://recht.nrw.de/lrgv/rechtsverordnung/11062005-verordnung-ueber-die-weiterbildungsabschnitte-einrichtungen-des": "28972",
   "https://recht.nrw.de/lrgv/rechtsverordnung/11102014-verordnung-ueber-die-bezirke-der-handwerkskammern-im-lande-nordrhein": "29970",
@@ -5795,7 +5753,6 @@
   "https://recht.nrw.de/lrgv/rechtsverordnung/14092016-verordnung-zur-regelung-von-zustaendigkeiten-nach-dem": "31634",
   "https://recht.nrw.de/lrgv/rechtsverordnung/14102015-landesfamilienkassenverordnung-nordrhein-westfalen": "28757",
   "https://recht.nrw.de/lrgv/rechtsverordnung/14102020-verordnung-zur-einrichtung-einer-haertefallkommission-nach-ss-23a": "28938",
-  "https://recht.nrw.de/lrgv/rechtsverordnung/14112015-verordnung-ueber-die-zuordnung-der-aemter-der-hauptamtlichen": "32413",
   "https://recht.nrw.de/lrgv/rechtsverordnung/14122019-verordnung-ueber-die-bevorratung-von-arzneimitteln-und": "28065",
   "https://recht.nrw.de/lrgv/rechtsverordnung/15022025-verordnung-zur-durchfuehrung-des-waffengesetzes": "28295",
   "https://recht.nrw.de/lrgv/rechtsverordnung/15032003-verordnung-ueber-die-zustaendigkeiten-nach-dem-mediendienste": "27776",
@@ -5839,7 +5796,6 @@
   "https://recht.nrw.de/lrgv/rechtsverordnung/17072019-verordnung-ueber-die-ausbildung-und-pruefung-fuer-die-laufbahn-der": "32027",
   "https://recht.nrw.de/lrgv/rechtsverordnung/17072025-verordnung-zur-regelung-der-zustaendigkeiten-auf-dem-gebiet-des-atom": "33779",
   "https://recht.nrw.de/lrgv/rechtsverordnung/17122013-verordnung-ueber-die-festsetzung-des-laermschutzbereichs-fuer-den": "30952",
-  "https://recht.nrw.de/lrgv/rechtsverordnung/17122014-lehrzulagenverordnung-nordrhein-westfalen-lehrzulv-nrw": "28059",
   "https://recht.nrw.de/lrgv/rechtsverordnung/17122014-verordnung-ueber-das-leistungsabhaengige-aufsteigen-den": "27885",
   "https://recht.nrw.de/lrgv/rechtsverordnung/17122014-verordnung-ueber-die-gewaehrung-von-praemien-und-zulagen-fuer": "27884",
   "https://recht.nrw.de/lrgv/rechtsverordnung/17122014-verordnung-ueber-die-gewaehrung-von-zulagen-fuer-lehrkraefte-mit": "27348",
@@ -5856,7 +5812,6 @@
   "https://recht.nrw.de/lrgv/rechtsverordnung/18072009-verordnung-zur-durchfuehrung-des-kirchensteuergesetzes": "29792",
   "https://recht.nrw.de/lrgv/rechtsverordnung/18122025-verordnung-ueber-den-betrieb-und-ausgestaltung-des-serviceportals": "32919",
   "https://recht.nrw.de/lrgv/rechtsverordnung/18122025-verordnung-ueber-die-festsetzung-von-zulassungszahlen-und-die": "34505",
-  "https://recht.nrw.de/lrgv/rechtsverordnung/18122025-verordnung-ueber-die-pauschale-krankenhausfoerderung": "33449",
   "https://recht.nrw.de/lrgv/rechtsverordnung/18122025-verordnung-zur-regelung-der-verarbeitung-von-schuelerinnen-und": "34506",
   "https://recht.nrw.de/lrgv/rechtsverordnung/19012018-verordnung-ueber-art-und-haeufigkeit-der-selbstueberwachung-von": "28427",
   "https://recht.nrw.de/lrgv/rechtsverordnung/19022022-ausbildungs-und-pruefungsordnung-fuer-desinfektorinnen-und": "31295",
@@ -5884,7 +5839,6 @@
   "https://recht.nrw.de/lrgv/rechtsverordnung/19022026-anerkennungs-und-foerderungsverordnung-anfoevo": "32345",
   "https://recht.nrw.de/lrgv/rechtsverordnung/19032025-pruefungsordnung-fuer-die-durchfuehrung-von-pruefungen-zum": "34342",
   "https://recht.nrw.de/lrgv/rechtsverordnung/19062012-rechtsverordnung-zur-regelung-der-zustaendigkeit-fuer-die-erteilung": "29008",
-  "https://recht.nrw.de/lrgv/rechtsverordnung/19062012-sitzungsverguetungsverordnung-sitzvergv": "27351",
   "https://recht.nrw.de/lrgv/rechtsverordnung/19062012-verordnung-ueber-die-bestimmung-der-zustaendigen-behoerden-aufgrund": "29430",
   "https://recht.nrw.de/lrgv/rechtsverordnung/19062012-verordnung-ueber-die-lehrverpflichtung-von-hauptamtlich-lehrenden": "29348",
   "https://recht.nrw.de/lrgv/rechtsverordnung/19062024-verordnung-zur-umsetzung-der-solaranlagen-pflicht-nach-ss-42a-und-ss": "34102",
