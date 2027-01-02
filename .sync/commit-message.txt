@@ -1,33 +1,6 @@
-Nordrhein-Westfalen Stand 2027-01-01: 9 geändert, 18 neu, 0 entfernt
+Nordrhein-Westfalen Stand 2027-01-02: 0 geändert, 0 neu, 0 entfernt
 
-- SaG NRW: Fassung gültig ab 15.12.2026
-- BesZVO NRW: Fassung gültig ab 01.01.2026
-- BDaG NRW: Fassung gültig ab 15.12.2026
-- ÖPNVG NRW: Fassung gültig ab 22.05.2026
-- 27976: Fassung gültig ab 01.04.2026
-- 31213: Fassung gültig ab 17.04.2021
-- PsychKG: Fassung gültig ab 24.12.2026
-- JuZuVO: Fassung gültig ab 24.12.2026
-- GO NRW: Fassung gültig ab 24.12.2026
-- neu: EStGemAntVO 2027, 2028 und 2029 (Verordnung über die Aufteilung und Auszahlung des Gemeindeanteils an der Einkommensteuer und die Abführung der Gewerbesteuerumlage für die Haushaltsjahre 2027, 2028 und 2029)
-- neu: UStAufteilVO 2027, 2028 und 2029 (Verordnung über die Aufteilung und Auszahlung des Gemeindeanteils an der Umsatzsteuer für die Haushaltsjahre 2027, 2028 und 2029)
-- neu: EZulVO (Verordnung über die Gewährung von Erschwerniszulagen)
-- neu: LAltGG NRW (Gesetz über die Gewährung eines Altersgeldes für das Land Nordrhein-Westfalen)
-- neu: SFortVO (Dritte Verordnung zur Entlastung von Bürgern und Wirtschaft in NRW - Fortgeltung der Schriftform im Landesrecht)
-- neu: MVergVO (Verordnung über die Gewährung von Mehrarbeitsvergütung für Beamtinnen und Beamte)
-- neu: VollstrVergVO (Verordnung über die Vergütung für Beamtinnen und Beamte im Vollstreckungsdienst)
-- neu: LehrzulVO (Verordnung über die Gewährung einer Stellenzulage an hauptamtliche Lehrkräfte bei verwaltungseigenen Aus- und Fortbildungseinrichtungen)
-- neu: KlAnKVO (Verordnung zur Erstellung kommunaler Klimaanpassungskonzepte)
-- neu: TESG (Gesetz zur Sicherung von Tarifentgelten bei öffentlichen Vergaben in Nordrhein-Westfalen)
-- neu: PauschKHFVO (Verordnung über die pauschale Krankenhausförderung)
-- neu: ZuStVO VK (Verordnung über die Einrichtung und Zuständigkeit der Vergabekammer Nordrhein-Westfalen)
-- neu: BDFortVO (Zweite Verordnung zur Entlastung von Bürgern und Wirtschaft in NRW – Verordnung zur Fortgeltung von landesrechtlichen Berichts- und Dokumentationspflichten)
-- neu: AG GewHG (Gesetz zur Ausführung des Gewalthilfegesetzes)
-- neu: FWoG NRW (Gesetz für fairen Wohnraum und zur Sicherstellung angemessener Wohn- und Unterbringungsverhältnisse im Land Nordrhein-Westfalen)
-- neu: HHG 2027 (Gesetz über die Feststellung des Haushaltsplans des Landes Nordrhein-Westfalen für das Haushaltsjahr 2027)
-- neu: GFG 2027 (Gesetz zur Regelung der Zuweisungen des Landes Nordrhein-Westfalen an die Gemeinden und Gemeindeverbände im Haushaltsjahr 2027)
-- neu: WTG (Wohn- und Teilhabegesetz)
 
 Nicht abrufbar (6): nw-27028, nw-27789, nw-28965, nw-30850, nw-33132, nw-34234
 
-Nicht gelöscht: 26 Dateien wären entfernt worden, zu viele für einen Abgleich
+Nicht gelöscht: 27 Dateien wären entfernt worden, zu viele für einen Abgleich
